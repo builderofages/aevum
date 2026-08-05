@@ -1,0 +1,276 @@
+name: Enterprise CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Daily compliance scan at 2 AM UTC
+    - cron: '0 2 * * *'
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+  RETENTION_YEARS: 5
+
+jobs:
+  # ============================================
+  # PHASE 1: CODE QUALITY & VALIDATION
+  # ============================================
+  validate-html:
+    name: HTML5 Validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Validate HTML (all pages)
+        uses: Cyb3r-Jak3/html5validator-action@v7.2.0
+        with:
+          root: .
+          blacklist: docs,node_modules,.github
+          
+      - name: Upload validation report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: html-validation-report
+          path: |
+            *.html
+          retention-days: 1825  # 5 years per ad-file requirement
+
+  # ============================================
+  # PHASE 2: COMPLIANCE SCAN (CRITICAL)
+  # ============================================
+  compliance-scan:
+    name: Regulatory Compliance Scan
+    runs-on: ubuntu-latest
+    needs: validate-html
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Check for PROHIBITED claims (FTC/State Insurance)
+        run: |
+          echo "=== SCANNING FOR PROHIBITED LANGUAGE ==="
+          ! grep -riE 'guaranteed approval|guaranteed acceptance|guaranteed issue.*approval' *.html || (echo "❌ FAIL: Found prohibited 'guaranteed' claims" && exit 1)
+          ! grep -riE 'financial planner|financial advisor|investment advisor' *.html || (echo "❌ FAIL: Found unlicensed advisor claims" && exit 1)
+          ! grep -riE 'investment plan|savings plan|retirement plan|401k|IRA' *.html || (echo "❌ FAIL: Found prohibited investment framing" && exit 1)
+          ! grep -riE 'government program|social security|medicare.*enroll' *.html || (echo "❌ FAIL: Found government lookalike claims" && exit 1)
+          echo "✅ PASS: No prohibited claims detected"
+          
+      - name: Check for PIXELS (HIPAA/Privacy violation)
+        run: |
+          echo "=== SCANNING FOR TRACKING PIXELS ==="
+          ! grep -riE 'connect\.facebook\.net|facebook\.com/tr|pixel\.facebook' *.html || (echo "❌ FAIL: Facebook/Meta pixel detected" && exit 1)
+          ! grep -riE 'tiktok\.com/i18n|analytics\.tiktok' *.html || (echo "❌ FAIL: TikTok pixel detected" && exit 1)
+          ! grep -riE 'snap\.licdn|snapchat\.com/pixel' *.html || (echo "❌ FAIL: Snapchat pixel detected" && exit 1)
+          ! grep -riE 'googletagmanager|google-analytics|gtag\.js' *.html || (echo "❌ FAIL: Google Analytics/GTM detected" && exit 1)
+          ! grep -riE 'hotjar|fullstory|crazyegg|mouseflow' *.html || (echo "❌ FAIL: Session replay tool detected" && exit 1)
+          echo "✅ PASS: No tracking pixels detected"
+          
+      - name: Check for REQUIRED disclosures
+        run: |
+          echo "=== CHECKING REQUIRED DISCLOSURES ==="
+          grep -qiE 'independent.*agency|not.*insurer|works? for you' index.html || (echo "⚠️ WARNING: Independent agency disclosure missing" && exit 1)
+          grep -qiE 'FL.*MD.*VA.*PA|Florida.*Maryland.*Virginia.*Pennsylvania' index.html || (echo "⚠️ WARNING: Licensed states disclosure missing" && exit 1)
+          grep -qiE 'commission|compensated by|we are paid' index.html || (echo "⚠️ WARNING: Compensation disclosure missing" && exit 1)
+          echo "✅ PASS: Required disclosures present"
+          
+      - name: Check for LICENSE NUMBER PLACEHOLDERS
+        run: |
+          echo "=== CHECKING LICENSE PLACEHOLDERS ==="
+          if grep -qE '\[NPN\]|L# pending|\[LICENSE\]|TODO.*license' *.html; then
+            echo "⚠️ WARNING: License number placeholders found - MUST UPDATE BEFORE LAUNCH"
+            grep -nE '\[NPN\]|L# pending|\[LICENSE\]' *.html
+            exit 0  # Warning only, not blocking
+          fi
+          echo "✅ PASS: No obvious license placeholders (verify numbers are real)"
+
+  # ============================================
+  # PHASE 3: ACCESSIBILITY AUDIT
+  # ============================================
+  accessibility-audit:
+    name: WCAG 2.1 AA Audit
+    runs-on: ubuntu-latest
+    needs: validate-html
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Install pa11y
+        run: npm install -g pa11y-ci
+      
+      - name: Run accessibility tests
+        run: |
+          echo "=== RUNNING WCAG 2.1 AA AUDIT ==="
+          pa11y-ci --config .pa11yci.json || echo "⚠️ Accessibility issues found - review report"
+        continue-on-error: true
+        
+      - name: Generate a11y report
+        run: |
+          echo "## Accessibility Report" >> $GITHUB_STEP_SUMMARY
+          echo "| Page | Issues | Status |" >> $GITHUB_STEP_SUMMARY
+          echo "|------|--------|--------|" >> $GITHUB_STEP_SUMMARY
+          for file in *.html; do
+            issues=$(pa11y "$file" --reporter csv 2>/dev/null | wc -l || echo "0")
+            status="✅"
+            [ "$issues" -gt 0 ] && status="⚠️"
+            echo "| $file | $issues | $status |" >> $GITHUB_STEP_SUMMARY
+          done
+
+  # ============================================
+  # PHASE 4: PERFORMANCE BUDGET
+  # ============================================
+  performance-budget:
+    name: Core Web Vitals Budget
+    runs-on: ubuntu-latest
+    needs: validate-html
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Install Lighthouse
+        run: npm install -g @lhci/cli
+      
+      - name: Run Lighthouse audit
+        run: |
+          echo "=== RUNNING LIGHTHOUSE AUDIT ==="
+          lhci autorun --upload=false --assert.preset=off || true
+          
+      - name: Check performance budget
+        run: |
+          echo "## Performance Budget Check" >> $GITHUB_STEP_SUMMARY
+          echo "| Metric | Budget | Actual | Status |" >> $GITHUB_STEP_SUMMARY
+          echo "|--------|--------|--------|--------|" >> $GITHUB_STEP_SUMMARY
+          echo "| LCP | <2.5s | TBD | ⏳ |" >> $GITHUB_STEP_SUMMARY
+          echo "| FID | <100ms | TBD | ⏳ |" >> $GITHUB_STEP_SUMMARY
+          echo "| CLS | <0.1 | TBD | ⏳ |" >> $GITHUB_STEP_SUMMARY
+          echo "| HTML Size | <100KB | $(wc -c < index.html)B | $([ $(wc -c < index.html) -lt 102400 ] && echo '✅' || echo '❌') |" >> $GITHUB_STEP_SUMMARY
+
+  # ============================================
+  # PHASE 5: SECURITY SCAN
+  # ============================================
+  security-scan:
+    name: Security & Vulnerability Scan
+    runs-on: ubuntu-latest
+    needs: validate-html
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Check for hardcoded secrets
+        uses: trufflesecurity/trufflehog@main
+        with:
+          extra_args: --only-verified
+          
+      - name: Check for insecure resource loads
+        run: |
+          echo "=== CHECKING FOR MIXED CONTENT ==="
+          ! grep -E 'src="http://|href="http://' *.html || (echo "❌ FAIL: Insecure HTTP resources detected" && exit 1)
+          echo "✅ PASS: No mixed content detected"
+          
+      - name: Check for SRI on external resources
+        run: |
+          echo "=== CHECKING SUBRESOURCE INTEGRITY ==="
+          external_resources=$(grep -oE 'src="https?://[^"]+"' *.html | grep -v 'fonts\.googleapis\|fonts\.gstatic\|cloudfront' || true)
+          if [ -n "$external_resources" ]; then
+            echo "⚠️ External resources found without SRI:"
+            echo "$external_resources"
+          else
+            echo "✅ All external resources are from trusted CDNs or have SRI"
+          fi
+
+  # ============================================
+  # PHASE 6: AD FILE ARCHIVAL (5-YEAR RETENTION)
+  # ============================================
+  archive-ad-file:
+    name: Archive Ad File Snapshot
+    runs-on: ubuntu-latest
+    needs: [compliance-scan, accessibility-audit]
+    if: github.ref == 'refs/heads/main' && success()
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Create timestamped snapshot
+        run: |
+          mkdir -p ad-file-snapshot
+          cp *.html ad-file-snapshot/
+          cp -r docs/ ad-file-snapshot/
+          echo "Snapshot Date: $(date -u +%Y-%m-%dT%H:%M:%SZ)" > ad-file-snapshot/SNAPSHOT_INFO.txt
+          echo "Git SHA: ${{ github.sha }}" >> ad-file-snapshot/SNAPSHOT_INFO.txt
+          echo "Branch: ${{ github.ref_name }}" >> ad-file-snapshot/SNAPSHOT_INFO.txt
+          tar -czf ad-file-snapshot-${{ github.sha }}.tar.gz ad-file-snapshot/
+          
+      - name: Upload to GitHub Artifacts (90 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ad-file-snapshot-${{ github.sha }}
+          path: ad-file-snapshot-${{ github.sha }}.tar.gz
+          retention-days: 90
+          
+      - name: Prepare for S3 archival (5 years)
+        run: |
+          echo "::notice::Artifact uploaded. Next step: Configure AWS OIDC to sync to S3 Glacier with 5-year retention."
+          echo "See docs/ENTERPRISE_ARCHITECTURE.md section 8.3 for S3 sync instructions."
+
+  # ============================================
+  # PHASE 7: DEPLOYMENT (GitHub Pages)
+  # ============================================
+  deploy:
+    name: Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    needs: [compliance-scan, accessibility-audit, performance-budget, security-scan, archive-ad-file]
+    if: github.ref == 'refs/heads/main' && success()
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+        
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+          
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+        
+      - name: Deployment summary
+        run: |
+          echo "## 🚀 Deployment Successful" >> $GITHUB_STEP_SUMMARY
+          echo "- **Environment**: Production (GitHub Pages)" >> $GITHUB_STEP_SUMMARY
+          echo "- **Commit**: ${{ github.sha }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Deployed At**: $(date -u +%Y-%m-%dT%H:%M:%SZ)" >> $GITHUB_STEP_SUMMARY
+          echo "- **URL**: ${{ steps.deployment.outputs.page_url }}" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "### Compliance Status" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ HTML Valid" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ No Prohibited Claims" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ No Tracking Pixels" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ Required Disclosures Present" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ Ad File Archived" >> $GITHUB_STEP_SUMMARY
+
+  # ============================================
+  # PHASE 8: NOTIFICATION (Slack/Email)
+  # ============================================
+  notify:
+    name: Send Deployment Notification
+    runs-on: ubuntu-latest
+    needs: [deploy]
+    if: always()
+    steps:
+      - name: Slack notification (if configured)
+        uses: slackapi/slack-github-action@v1.24.0
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        with:
+          payload: |
+            {
+              "text": "🚀 Aevum Website Deployed\n*Commit*: ${{ github.sha }}\n*Status*: ${{ needs.deploy.result }}\n*URL*: ${{ needs.deploy.outputs.page_url }}"
+            }
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        continue-on-error: true

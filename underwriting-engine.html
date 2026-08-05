@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PERENNE · Instant Eligibility Engine</title>
+<title>Aevum · Instant Eligibility Engine</title>
 <style>
 :root{--bg:#060709;--pnl:#0c0e13;--pnl2:#11141b;--ink:#F3EFE7;--mut:#9AA0AC;--mut2:#5B6480;--red:#C02A32;--red2:#E0454E;--amber:#C99A5B;--grn:#3FA46A;--line:rgba(243,239,231,.09)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -61,7 +61,7 @@ a{color:var(--red2)}
 </head>
 <body>
 <div class="wrap">
-  <div class="tag">PERENNE · Instant Eligibility Engine</div>
+  <div class="tag">Aevum · Instant Eligibility Engine</div>
   <h1>See what you qualify for — <span style="font-style:italic">before</span> anyone calls you.</h1>
   <p class="sub">Answer honestly. This runs the same first-pass logic a carrier's accelerated-underwriting engine uses — build, tobacco, health knockouts, and condition dispositions across FL, MD, VA &amp; PA — and returns a real routing decision, the product that fits, an estimated monthly range, and the coverage amount your family actually needs. No contact info required to see your result.</p>
   <div class="bar"></div>
@@ -279,7 +279,7 @@ document.getElementById('f').addEventListener('submit',e=>{
 
  // next step
  html+=`<div class="detail"><h3>Your next step</h3>
-   <div class="li"><span class="ic">1</span><span>A licensed PERENNE advisor confirms this with the live carrier that fits you best — we shop 40+ so you don't overpay.</span></div>
+   <div class="li"><span class="ic">1</span><span>A licensed Aevum advisor confirms this with the live carrier that fits you best — we shop 40+ so you don't overpay.</span></div>
    <div class="li"><span class="ic">2</span><span>${verdict==='gi'?'Guaranteed-acceptance application — no exam, no health questions.':verdict==='approve'&&(product==='noexam'||product==='final')?'No-exam application — often a same-day decision.':'A brief review (and possibly a quick exam) locks your rate.'}</span></div>
    <div class="li"><span class="ic">3</span><span>You have a ${FREELOOK[state]}-day free look in ${({FL:'Florida',MD:'Maryland',VA:'Virginia',PA:'Pennsylvania'})[state]} — full refund if you change your mind. No risk to start.</span></div>
    <button class="go" style="margin-top:18px" onclick="document.getElementById('lead').scrollIntoView({behavior:'smooth'})">Lock in this rate →</button>
@@ -290,7 +290,7 @@ document.getElementById('f').addEventListener('submit',e=>{
  </div>`;
 
  const out=document.getElementById('out'); out.innerHTML=html; out.style.display='block';
- document.getElementById('disc').textContent="Estimate only — not an offer of insurance. Eligibility, rate class, and price are determined by the issuing carrier through underwriting and are not final until a policy is issued. Figures are representative 2025–26 ranges for the four states shown and will vary by carrier, exact health, and product. PERENNE is an independent agency, not an insurer; products offered only where licensed (FL, MD, VA, PA).";
+ document.getElementById('disc').textContent="Estimate only — not an offer of insurance. Eligibility, rate class, and price are determined by the issuing carrier through underwriting and are not final until a policy is issued. Figures are representative 2025–26 ranges for the four states shown and will vary by carrier, exact health, and product. Aevum is an independent agency, not an insurer; products offered only where licensed (FL, MD, VA, PA).";
  out.scrollIntoView({behavior:'smooth',block:'start'});
 });
 </script>
