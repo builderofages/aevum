@@ -1,0 +1,35 @@
+/* Design tokens. Measured from the reference system, not guessed.
+ * Light is the bare :root block; the two dark blocks must stay in sync
+ * with each other -- one covers the system setting, one the explicit
+ * data-theme toggle. Never define a colour only inside a dark block. */
+
+:root{
+  --pap:#FFFFFF; --ink:#0F1D2A; --navy:#042C53; --navy-deep:#04223F; --navy-mid:#1863A5;
+  --plate:#04223F; --plate-line:rgba(255,255,255,.11); --plate-dim:#A9C4DE; --plate-hi:#9CC4EC;
+  --mist:#F7FAFD; --ice:#E3EEF8; --slate:#64748B; --lede:#566376;
+  --line:#DEE5ED; --line2:#C8D5E4;
+  --ok:#1F8A5B; --warn:#9A6B12; --miss:#B4342B;
+  --rc:1rem; --rcard:1.25rem;
+  --sh-md:0 4px 12px -2px rgba(4,44,83,.10),0 2px 6px -1px rgba(4,44,83,.06);
+  --sh-cta:0 4px 14px -4px rgba(4,44,83,.22);
+  --sh-plate:0 40px 80px -24px rgba(3,24,46,.45),0 16px 36px -12px rgba(3,24,46,.28);
+  --cta-bg:#032F54; --cta-fg:#fff; --cta-h:#04223F; --ghost:rgba(4,44,83,.25);
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --pap:#04223F; --ink:#E6F1FB; --navy:#E6F1FB; --navy-deep:#031B33; --navy-mid:#9CC4EC;
+  --plate:#031B33; --plate-line:rgba(255,255,255,.10);
+  --mist:#052C4F; --ice:#0B3A63; --slate:#9BB4CC; --lede:#A9C4DE;
+  --line:#0E3B66; --line2:#1B5183;
+  --ok:#5FD39A; --warn:#E0B457; --miss:#F08A7C;
+  --sh-md:none; --sh-cta:none; --sh-plate:0 40px 80px -24px rgba(0,0,0,.5);
+  --cta-bg:#9CC4EC; --cta-fg:#04223F; --cta-h:#BBD6F2; --ghost:rgba(156,196,236,.35);
+}}
+:root[data-theme="dark"]{
+  --pap:#04223F; --ink:#E6F1FB; --navy:#E6F1FB; --navy-deep:#031B33; --navy-mid:#9CC4EC;
+  --plate:#031B33; --plate-line:rgba(255,255,255,.10);
+  --mist:#052C4F; --ice:#0B3A63; --slate:#9BB4CC; --lede:#A9C4DE;
+  --line:#0E3B66; --line2:#1B5183;
+  --ok:#5FD39A; --warn:#E0B457; --miss:#F08A7C;
+  --sh-md:none; --sh-cta:none; --sh-plate:0 40px 80px -24px rgba(0,0,0,.5);
+  --cta-bg:#9CC4EC; --cta-fg:#04223F; --cta-h:#BBD6F2; --ghost:rgba(156,196,236,.35);
+}

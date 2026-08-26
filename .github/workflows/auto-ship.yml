@@ -6,7 +6,9 @@ name: Auto ship
 
 on:
   push:
-    branches-ignore: [main]
+    # review/** is excluded on purpose: those branches exist to be read and
+    # changed in a pull request, not to merge themselves into main.
+    branches-ignore: [main, 'review/**']
 
 permissions:
   contents: write

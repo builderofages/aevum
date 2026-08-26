@@ -1,0 +1,361 @@
+[
+ {
+  "slug": "life-insurance-florida",
+  "name": "Florida",
+  "abbr": "FL",
+  "res": true,
+  "h1": "Life insurance in <i>Florida.</i>",
+  "sub": "We are a Florida resident agency. This is the state we know best, and the state whose rules protect you most specifically.",
+  "pop": "23.4 million",
+  "facts": [
+   [
+    "free",
+    "<i>14</i>",
+    "Day free look on life policies"
+   ],
+   [
+    "ann",
+    "<i>21</i>",
+    "Day free look on annuities"
+   ],
+   [
+    "hrs",
+    "<i>8</i>a–8p",
+    "State calling window, stricter than federal"
+   ],
+   [
+    "verify",
+    "<i>FL</i>DFS",
+    "Verify any licence in 30 seconds"
+   ]
+  ],
+  "rules": [
+   [
+    "A 14-day free look on life, 21 days on annuities",
+    "Florida gives you fourteen days from delivery to read the policy, change your mind, and get every dollar back — longer than the ten days most states require. On an annuity it is twenty-one. Use it. Read the contract, not the brochure."
+   ],
+   [
+    "A perpetual agent licence — but an appointment is still required",
+    "Florida producer licences do not expire, which is unusual. That does not mean an agent can sell you anything: they must also hold a current appointment with the issuing carrier. Both are publicly verifiable."
+   ],
+   [
+    "Rebating is legal here — under six strict conditions",
+    "Florida is one of only two states where an agent may legally rebate part of their commission (Fla. Stat. §626.572), and only if the rebate is available to everyone in the same actuarial class, filed with the carrier, applied identically, and displayed publicly. Most carriers prohibit it contractually regardless. If an agent offers you cash to sign, ask to see the filed schedule."
+   ],
+   [
+    "Twisting and churning are specific offences",
+    "Florida names twisting (§626.9541(1)(l)) and churning (§626.9541(1)(aa)) as unfair trade practices with licence-revocation exposure. If an agent pressures you to replace an existing policy, they are required to walk you through a formal comparison first — Notice Regarding Replacement, signed by both of you."
+   ],
+   [
+    "The Florida Telephone Solicitation Act is stricter than federal law",
+    "Calls are limited to 8am–8pm, capped at three per twenty-four hours on the same subject, and the statute carries a private right of action at $500 per call, trebled for willful violations. If someone is calling you repeatedly about life insurance, they are breaking Florida law."
+   ],
+   [
+    "All-party consent for call recording",
+    "Florida requires every party to consent to a recorded call (§934.03). Any legitimate agency records calls and tells you so at the start. If a call is not announced, that tells you something."
+   ]
+  ],
+  "cities": [
+   "Jacksonville",
+   "Miami",
+   "Tampa",
+   "Orlando",
+   "St. Petersburg",
+   "Port St. Lucie",
+   "Cape Coral",
+   "Hialeah",
+   "Tallahassee",
+   "Fort Lauderdale",
+   "Pembroke Pines",
+   "Cape Canaveral",
+   "Sarasota",
+   "Naples",
+   "Gainesville",
+   "Ocala"
+  ]
+ },
+ {
+  "slug": "life-insurance-maryland",
+  "name": "Maryland",
+  "abbr": "MD",
+  "res": false,
+  "h1": "Life insurance in <i>Maryland.</i>",
+  "sub": "Licensed as a non-resident agency in Maryland, writing the same carriers on the same rates as anywhere else.",
+  "pop": "6.2 million",
+  "facts": [
+   [
+    "free",
+    "<i>10</i>",
+    "Day minimum free look"
+   ],
+   [
+    "hrs",
+    "<i>8</i>a–8p",
+    "Stop the Spam Calls Act window"
+   ],
+   [
+    "cap",
+    "<i>3</i>/24h",
+    "Solicitations per subject, per day"
+   ],
+   [
+    "rec",
+    "<i>All</i>",
+    "Party consent for recorded calls"
+   ]
+  ],
+  "rules": [
+   [
+    "A minimum ten-day free look",
+    "Ten days from delivery to cancel for a full refund. Many carriers print longer periods on Maryland forms — read the number on your actual contract and hold the carrier to whichever is longer."
+   ],
+   [
+    "The Stop the Spam Calls Act, effective January 2024",
+    "Maryland's mini-TCPA covers calls, texts <em>and voicemail</em>, restricts solicitation to 8am–8pm, caps it at three per subject per twenty-four hours, and routes enforcement through the Consumer Protection Act — with fines up to $1,000, $5,000 for repeat violations, and up to a year of imprisonment."
+   ],
+   [
+    "All-party recording consent",
+    "Maryland requires consent from every party to record a call. Any agency calling you should announce it in the opening seconds."
+   ],
+   [
+    "Prelicensing was dropped in October 2024",
+    "Maryland removed its approved-program-of-study requirement for new producers. Continuing education — twenty-four hours including three of ethics — still applies, and licences run two years."
+   ],
+   [
+    "Best-interest standard on annuities",
+    "Maryland has adopted the NAIC 2020 best-interest amendment. Any annuity recommendation carries four obligations on the producer: care, disclosure, conflict of interest and documentation — including telling you how they are paid, before recommending anything."
+   ]
+  ],
+  "cities": [
+   "Baltimore",
+   "Columbia",
+   "Germantown",
+   "Silver Spring",
+   "Waldorf",
+   "Glen Burnie",
+   "Ellicott City",
+   "Frederick",
+   "Dundalk",
+   "Rockville",
+   "Bethesda",
+   "Gaithersburg",
+   "Towson",
+   "Bowie",
+   "Annapolis",
+   "Salisbury"
+  ]
+ },
+ {
+  "slug": "life-insurance-virginia",
+  "name": "Virginia",
+  "abbr": "VA",
+  "res": false,
+  "h1": "Life insurance in <i>Virginia.</i>",
+  "sub": "Licensed as a non-resident agency in Virginia, regulated by the Bureau of Insurance at the State Corporation Commission.",
+  "pop": "8.7 million",
+  "facts": [
+   [
+    "free",
+    "<i>10</i>",
+    "Day minimum free look"
+   ],
+   [
+    "hrs",
+    "<i>8</i>a–9p",
+    "Telephone Privacy Protection Act window"
+   ],
+   [
+    "opt",
+    "<i>10</i> yr",
+    "Opt-out mandate on texted STOP"
+   ],
+   [
+    "scrub",
+    "<i>31</i>",
+    "Day registry scrub requirement"
+   ]
+  ],
+  "rules": [
+   [
+    "A minimum ten-day free look",
+    "Ten days from delivery to cancel for a full refund. Check the delivered contract — carriers frequently print longer."
+   ],
+   [
+    "The amended Telephone Privacy Protection Act, effective January 2026",
+    "Virginia now expressly covers text messages, requires a caller to give their <em>first and last name</em>, mandates a 31-day registry scrub, and imposes a <b>ten-year</b> opt-out obligation once you reply STOP. Damages run $500 for a first violation, $1,000 for a second and $5,000 for each one after."
+   ],
+   [
+    "One-party recording consent",
+    "Virginia is a one-party consent state, meaning an agent may legally record without announcing it. We announce anyway, on every call, in every state — the recording is as much your protection as ours."
+   ],
+   [
+    "No prelicensing requirement, and the shortest exam window in the country",
+    "Virginia does not require a prelicensing course, but exam scores are valid only 183 days. Licences run two years and renew for $10 — the cheapest renewal in the United States."
+   ],
+   [
+    "Adopted the illustration and replacement models",
+    "Virginia has not adopted the NAIC life illustration model, but regulates illustrations through its Unfair Trade Practices Act, and has adopted the replacement model in full. Any agent proposing to replace an existing policy must give you a signed Notice Regarding Replacement."
+   ]
+  ],
+  "cities": [
+   "Virginia Beach",
+   "Chesapeake",
+   "Norfolk",
+   "Arlington",
+   "Richmond",
+   "Newport News",
+   "Alexandria",
+   "Hampton",
+   "Roanoke",
+   "Portsmouth",
+   "Suffolk",
+   "Lynchburg",
+   "Harrisonburg",
+   "Charlottesville",
+   "Danville",
+   "Manassas"
+  ]
+ },
+ {
+  "slug": "life-insurance-pennsylvania",
+  "name": "Pennsylvania",
+  "abbr": "PA",
+  "res": false,
+  "h1": "Life insurance in <i>Pennsylvania.</i>",
+  "sub": "Licensed as a non-resident agency in Pennsylvania — a state where an agent must be appointed by the carrier before they may legally solicit you at all.",
+  "pop": "13.0 million",
+  "facts": [
+   [
+    "free",
+    "<i>10</i>",
+    "Day minimum free look"
+   ],
+   [
+    "appt",
+    "<i>Pre</i>",
+    "Appointment required before solicitation"
+   ],
+   [
+    "hrs",
+    "<i>8</i>a–9p",
+    "And no Sunday calls before noon"
+   ],
+   [
+    "rec",
+    "<i>All</i>",
+    "Party consent for recorded calls"
+   ]
+  ],
+  "rules": [
+   [
+    "Appointment before solicitation — one of only three states",
+    "Pennsylvania is unusual and it is in your favour. An agent may not legally solicit you until the carrier has already filed an appointment for them. Most states allow a fifteen-day grace after the first application. Here, if they are talking to you about a carrier's product, that appointment should already exist."
+   ],
+   [
+    "A minimum ten-day free look",
+    "Ten days from delivery to cancel for a full refund. Annuity replacements carry twenty days."
+   ],
+   [
+    "All-party recording consent",
+    "Pennsylvania requires consent from every party to a recorded call, with criminal exposure for violations. Expect an announcement in the opening seconds of any legitimate call."
+   ],
+   [
+    "Its own do-not-call registry and telemarketer registration",
+    "Pennsylvania runs a state registry separate from the federal one and requires telemarketers to register. Calling hours are 8am–9pm, with Sunday calls not permitted before noon."
+   ],
+   [
+    "Twenty-four hours of prelicensing including three of ethics",
+    "Pennsylvania is one of the stricter states on producer education, requiring twenty-four prelicensing hours with a mandatory ethics component before anyone can sit the exam."
+   ]
+  ],
+  "cities": [
+   "Philadelphia",
+   "Pittsburgh",
+   "Allentown",
+   "Erie",
+   "Reading",
+   "Scranton",
+   "Bethlehem",
+   "Lancaster",
+   "Harrisburg",
+   "York",
+   "Altoona",
+   "Wilkes-Barre",
+   "Chester",
+   "Williamsport",
+   "State College",
+   "Bensalem"
+  ]
+ },
+ {
+  "slug": "life-insurance-texas",
+  "name": "Texas",
+  "abbr": "TX",
+  "res": false,
+  "h1": "Life insurance in <i>Texas.</i>",
+  "sub": "Texas is next on our licensing roadmap. Everything on this page is accurate; we will say plainly when we can transact there.",
+  "pop": "31.3 million",
+  "facts": [
+   [
+    "free",
+    "<i>10</i>",
+    "Day free look on life"
+   ],
+   [
+    "ann",
+    "<i>20</i>–30",
+    "Day free look on annuities"
+   ],
+   [
+    "sms",
+    "<i>SB</i>140",
+    "Now covers text messages"
+   ],
+   [
+    "rec",
+    "<i>One</i>",
+    "Party recording consent"
+   ]
+  ],
+  "rules": [
+   [
+    "A ten-day free look on life, twenty on annuities",
+    "Ten days from delivery on a life policy. Annuities get twenty days on a new contract and thirty on a replacement — among the more generous in the country."
+   ],
+   [
+    "Senate Bill 140, effective September 2025",
+    "Texas substantially expanded its telephone solicitation law. “Telephone call” now expressly includes text, graphic messages and images. Telemarketers must register with the Secretary of State at $200 per location plus a $10,000 security, and failure to register is a Class A misdemeanour. Private damages run to $1,500 per violation, trebled for willful conduct."
+   ],
+   [
+    "Its own do-not-call registry",
+    "Texas maintains a state no-call list separate from the federal registry. Sunday calls are restricted to noon or later."
+   ],
+   [
+    "One-party recording consent",
+    "Texas permits recording with the consent of one party. We announce recording on every call regardless of state."
+   ],
+   [
+    "Half of all continuing education must be classroom-equivalent",
+    "Texas holds producers to one of the stricter CE formats in the country — at least twelve of the twenty-four biennial hours must be classroom or classroom-equivalent, with a $50-per-hour fine for deficiencies."
+   ]
+  ],
+  "cities": [
+   "Houston",
+   "San Antonio",
+   "Dallas",
+   "Austin",
+   "Fort Worth",
+   "El Paso",
+   "Arlington",
+   "Corpus Christi",
+   "Plano",
+   "Laredo",
+   "Lubbock",
+   "Garland",
+   "Irving",
+   "Amarillo",
+   "Brownsville",
+   "McKinney"
+  ]
+ }
+]

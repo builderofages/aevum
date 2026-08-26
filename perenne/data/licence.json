@@ -1,0 +1,45 @@
+{
+ "h": "Before any of this matters, <i>you have to be allowed to sell.</i>",
+ "lede": "Seven requirements, in the order they happen. Tick each one as you finish it. Everything here is quoted from the Department's own licence sheet.",
+ "teach": "<div class=\"lab\">The one people miss</div><p>Passing the exam does not let you sell anything. A Florida licence is inert until an insurer <b>appoints</b> you. No appointment, no transacting, and the licence <b>expires after 48 consecutive months unappointed</b>.</p><p>Three clocks also run at different speeds: your <b>60-hour course is good for 4 years</b>, <b>fingerprints 12 months</b> for a new applicant, and a <b>passing exam result just 1 year</b>. Let one lapse before the next step and you pay for that step twice.</p>",
+ "sources": [
+  [
+   "Florida DFS 2-15 licence sheet",
+   "https://www.myfloridacfo.com/docs-sf/insurance-agents-and-agency-services-libraries/agents-docs/licensure/agents-adjusters/2-15-resident-health-life-agent-license.pdf"
+  ],
+  [
+   "Pearson VUE candidate handbook",
+   "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121000.pdf"
+  ]
+ ],
+ "checks": [
+  [
+   "Confirm you qualify",
+   "18+, bona fide Florida resident, US citizen or legal alien with work authorization, not employed by the VA or a state service office, and no resident licence in another state."
+  ],
+  [
+   "Check for an exemption first",
+   "A CLU designation, or a degree with 9+ credit hours covering health, life, annuities and variable contracts, exempts you from the exam entirely. So does holding an equivalent resident licence a year and applying within 90 days of becoming a Florida resident."
+  ],
+  [
+   "Complete the 60-hour course",
+   "DFS-approved, for life and health including variable annuity. Valid four years."
+  ],
+  [
+   "Get fingerprinted",
+   "Required of every applicant. Valid 12 months for a new applicant."
+  ],
+  [
+   "Apply through MyProfile",
+   "Send prerequisite proof to AgentLicensing@MyFloridaCFO.com. Approved providers submit automatically within 21 days. Fingerprint fee is billed separately."
+  ],
+  [
+   "Pass exam 0215",
+   "$44, 2h45m, 70% to pass, five attempts per 12 months. Result valid one year."
+  ],
+  [
+   "Get appointed by a carrier",
+   "The licence does nothing until this happens. Appointments renew every 24 months in your birth month."
+  ]
+ ]
+}

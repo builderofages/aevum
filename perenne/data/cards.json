@@ -1,0 +1,779 @@
+[
+ {
+  "t": "FL",
+  "q": "Who regulates insurance <i>agents</i> in Florida?",
+  "a": "The <b>Department of Financial Services (DFS)</b>, headed by the Chief Financial Officer.",
+  "w": "The Office of Insurance Regulation (OIR) regulates the <em>companies</em> — rates, forms, solvency, certificates of authority. Both sit under the Financial Services Commission. Confusing DFS with OIR is one of the most common Florida-block errors.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Twisting versus churning — the distinction.",
+  "a": "<b>Twisting</b>: misleading or fraudulent comparisons to induce a lapse, surrender or replacement — generally to <em>another insurer</em>.<br><b>Churning</b>: using values in an existing policy to buy another from the <em>same insurer or an affiliate</em>, for commission, with no reasonable basis for believing it benefits the policyholder.",
+  "w": "Different insurer = twisting. Same insurer = churning. Students blur these constantly.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "What is sliding?",
+  "a": "Representing that <b>additional coverage is required by law</b> when it is not; representing coverage is <b>included at no charge</b> when a charge applies; or charging for ancillary coverage <b>without informed consent</b>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Is rebating legal in Florida?",
+  "a": "<b>Yes</b> — under §626.572, if six conditions are met.",
+  "w": "<em>This is the single most-missed Florida question.</em> Every national text says rebating is illegal. Florida is one of the very few states where it is not.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "The six conditions for a lawful Florida rebate.",
+  "a": "1. Available to <b>all insureds in the same actuarial class</b>.<br>2. Made per a <b>rebating schedule filed with the insurer</b>.<br>3. <b>Same percentage</b> to everyone buying the same policy for the same amount.<br>4. <b>Not</b> on a policy from an insurer that prohibits rebating.<br>5. Schedule <b>displayed in public view</b> at the agent's place of business.<br>6. Amount <b>not based on</b> age, sex, residence, race, nationality, ethnic origin, marital status or occupation.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Can you mention the guaranty association when selling?",
+  "a": "<b>No.</b> It is an unfair trade practice to use the guaranty association's existence as a <em>sales inducement</em>.",
+  "w": "Reliably tested. The association exists; advertising it does not.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Do Florida agent licences expire?",
+  "a": "<b>No — they are perpetual</b>, as long as continuing education is met and at least one appointment is maintained.",
+  "w": "Unusual, and tested. But an appointment is still required to transact.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "What is an appointment?",
+  "a": "Authorisation <b>filed by an insurer</b> allowing an agent to represent it and transact its business.",
+  "w": "A licence alone is not enough. Licence = the state's permission to be an agent. Appointment = one carrier's permission to sell <em>its</em> products.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Is there a temporary 2-15 licence in Florida?",
+  "a": "DFS states <b>no temporary agent licence is currently offered</b> for this line.",
+  "w": "Older prep texts still reference limited temporaries under §626.291 (death or disability of a licensed agent). Know the concept; do not be thrown if the answer is 'none'.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "What happens if you move out of Florida?",
+  "a": "Your resident licence and all appointments <b>terminate immediately</b>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "What does 'fiduciary capacity' mean for an agent?",
+  "a": "Premiums you collect <b>belong to the insurer</b>. They must be accounted for and remitted, and never commingled with personal funds.",
+  "w": "Conversion of premium is a felony, not a licensing matter.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Can you share a commission with an unlicensed person?",
+  "a": "<b>Never.</b> Charges for extra services must be separately stated and disclosed in writing.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Defamation under §626.9541?",
+  "a": "Knowingly circulating a statement that is <b>false or maliciously derogatory</b> about a person, calculated to injure them.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Boycott, coercion and intimidation?",
+  "a": "<b>Concerted action</b> producing an unreasonable restraint of trade or a monopoly.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Two Florida-specific protected characteristics in unfair discrimination?",
+  "a": "<b>Domestic violence victim status</b> and <b>sexual orientation</b>.",
+  "w": "Florida names these expressly — national material usually does not.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Advertising insurance as 'free' in Florida?",
+  "a": "<b>Prohibited.</b> Advertising, offering or providing 'free' insurance is an enumerated unfair trade practice.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Effect of divorce on a spouse beneficiary designation?",
+  "a": "The designation is generally <b>void upon dissolution of the marriage</b>, unless the decree or a later designation provides otherwise.",
+  "w": "A Florida-specific rule and a favourite exam trap.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Does interest accrue on a Florida death benefit?",
+  "a": "<b>Yes</b> — from the date of death or proof of death. §627.4615",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Buyer's Guide and Policy Summary — when?",
+  "a": "Delivered so the buyer can compare, <b>at or before policy delivery</b>. For Medicare supplement, the Buyer's Guide goes out <b>at application</b> with an outline of coverage.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Which Florida rule governs replacement?",
+  "a": "<b>Fla. Admin. Code Ch. 69O-151.</b>",
+  "w": "Requires a Notice Regarding Replacement signed by both parties, a Statement of Existing Policies on the application, comparison information, and retention of all sales material.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Admitted versus non-admitted insurer?",
+  "a": "<b>Admitted (authorised)</b> holds a Certificate of Authority from the OIR. <b>Non-admitted</b> does not.",
+  "w": "Non-admitted is not the same as illegal — surplus lines insurers are non-admitted but lawful.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Stock versus mutual insurer?",
+  "a": "<b>Stock</b>: owned by shareholders; dividends are <em>taxable</em> corporate distributions.<br><b>Mutual</b>: owned by policyholders; dividends are a <em>non-taxable return of premium</em>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Domestic, foreign, alien?",
+  "a": "<b>Domestic</b>: incorporated in Florida. <b>Foreign</b>: another US state. <b>Alien</b>: another country.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Must an agent reply to a DFS inquiry?",
+  "a": "<b>Yes.</b> Failure to respond to a departmental inquiry is itself a violation.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "What is a secondary addressee?",
+  "a": "A person the policyowner designates to <b>also receive lapse notices</b>.",
+  "w": "A Florida consumer protection aimed largely at seniors — so a missed premium does not silently kill a policy.",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "What is misrepresentation under §626.9541?",
+  "a": "Any statement about a policy's terms, benefits, dividends or the insurer's financial condition that is <b>untrue, deceptive or misleading</b> — or that induces a policy to lapse.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "What is concealment?",
+  "a": "<b>Failure to disclose a known material fact.</b> In Florida it is an enumerated unfair method of competition.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "What happens if you miss your CE?",
+  "a": "The licence is suspended or terminated. Florida licences are perpetual <b>only while</b> CE and at least one appointment remain current.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "FL",
+  "q": "Are life insurance proceeds protected from creditors in Florida?",
+  "a": "<b>Generally yes</b>, for the beneficiary. Florida law protects death proceeds from the beneficiary's and the insured's creditors.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "The three shapes of term insurance.",
+  "a": "<b>Level</b> (face stays the same), <b>decreasing</b> (face declines — used for mortgages), <b>increasing</b> (face rises).",
+  "w": "Annually renewable term is a fourth form: level face, <em>increasing premium</em>, renewable each year with no evidence of insurability.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Annually renewable term?",
+  "a": "Renewable each year <b>without evidence of insurability</b>; the premium <b>increases annually</b> with attained age.",
+  "w": "The purest, cheapest form of term in year one — and the most expensive by year twenty.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Whole life variants?",
+  "a": "<b>Straight/ordinary</b> — premiums to age 100 or 121.<br><b>Limited-pay</b> — 20-pay, or paid up at 65; higher premium, shorter paying period.<br><b>Single premium</b> — one payment, immediately paid up.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Universal life Option A versus Option B.",
+  "a": "<b>Option A: LEVEL death benefit.</b> Cash value grows inside the face amount.<br><b>Option B: INCREASING death benefit.</b> Face amount plus cash value. Costs more.",
+  "w": "A = level. B = bigger. Reliably tested.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "What is the corridor in universal life?",
+  "a": "The IRS-required <b>gap between cash value and death benefit</b> that keeps the contract a life insurance policy rather than an investment.",
+  "w": "If cash value creeps too close to the face amount, the death benefit is forced upward to preserve the corridor.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Who bears the investment risk in variable life?",
+  "a": "<b>The policyowner.</b> Values sit in a <em>separate account</em>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "What licensing does selling variable products require?",
+  "a": "A state <b>life licence</b> plus <b>FINRA registration</b> (SIE and Series 6 or 7).",
+  "w": "Dual regulation: SEC and FINRA on the securities side, the state on the insurance side. A prospectus is required.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Separate account versus general account?",
+  "a": "<b>Separate</b>: variable products, not guaranteed, policyowner bears the risk.<br><b>General</b>: fixed products, insurer bears the risk; all guarantees are supported by it.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Indexed universal life — how is interest credited?",
+  "a": "By reference to an <b>index</b>, subject to a <b>cap</b> and a <b>floor</b>. The policy is not invested in the market.",
+  "w": "Illustrations are governed by AG 49-B, which capped the illustrated rate and folded bonuses into it. The NAIC has revised these rules three times because carriers kept engineering around them.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "What is an endowment?",
+  "a": "A policy that pays the <b>face amount at maturity</b> if the insured is still alive.",
+  "w": "Modern endowments fail the IRS definition of life insurance and lose the favourable tax treatment — which is why you rarely see them.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Jumping juvenile and the payor benefit rider?",
+  "a": "<b>Jumping juvenile</b>: a juvenile policy whose face automatically increases — often fivefold — at a set age, with no evidence of insurability.<br><b>Payor benefit rider</b>: waives premium if the <em>adult paying</em> dies or becomes disabled.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Modified whole life versus modified/graded <i>benefit</i>?",
+  "a": "<b>Modified whole life</b> lowers the <em>premium</em> in the early years, then raises it.<br><b>Graded benefit</b> limits the <em>death benefit</em> in the early years.",
+  "w": "One is about what you pay. The other is about what they pay. Do not merge them.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "First-to-die versus survivorship life?",
+  "a": "<b>Joint (first-to-die)</b> pays on the first death — buy-sell agreements, income replacement.<br><b>Survivorship (second-to-die)</b> pays on the second — estate liquidity, and it is cheaper because the payout is later.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "How is group life underwritten?",
+  "a": "<b>No individual underwriting.</b> A master policy goes to the sponsor; members receive certificates.",
+  "w": "The group must exist for a purpose other than obtaining insurance.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "What is credit life insurance?",
+  "a": "<b>Decreasing term</b> securing a loan. The creditor is the beneficiary, up to the outstanding balance.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Term versus permanent, in one line?",
+  "a": "<b>Term</b> is pure protection for a stated period, with no cash value.<br><b>Permanent</b> builds cash value and does not expire.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Return of premium term?",
+  "a": "Refunds the premiums paid if the insured survives the term. Costs roughly <b>two to three times</b> standard term.",
+  "w": "You are effectively lending the carrier money at a poor rate of return.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Viatical versus life settlement?",
+  "a": "<b>Viatical</b>: the insured is <em>terminally or chronically ill</em>.<br><b>Life settlement</b>: the insured is generally older but <em>not</em> terminally ill.",
+  "w": "Both sell an in-force policy to a third party for more than cash surrender value but less than face.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "What is STOLI / IOLI?",
+  "a": "<b>Stranger- or investor-originated life insurance</b> — a policy procured for the benefit of someone with <b>no insurable interest</b>. Illegal.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "When must insurable interest exist?",
+  "a": "<b>At the time of application only.</b> Not at the time of death.",
+  "w": "A classic trap. A divorced spouse who was properly the beneficiary at issue does not lose the proceeds because the interest later ended.",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "Who has insurable interest?",
+  "a": "<b>Yourself</b>, without limit. A <b>spouse</b>. Anyone in whom you have a <b>financial or close blood relationship</b>. A business, in a <b>key employee or partner</b>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "LIFE",
+  "q": "What is third-party ownership?",
+  "a": "The <b>owner, insured and beneficiary can all be different people</b>.",
+  "w": "Standard in business planning and in irrevocable life insurance trusts used for estate liquidity.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "The three nonforfeiture options.",
+  "a": "<b>1. Cash surrender</b> — take the cash, coverage ends.<br><b>2. Reduced paid-up</b> — a smaller face amount, paid up, <em>for life</em>.<br><b>3. Extended term</b> — the <em>same face amount</em>, for a limited period.",
+  "w": "Guaranteed by the Standard Nonforfeiture Law, Fla. Stat. 627.476.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Which nonforfeiture option is automatic?",
+  "a": "<b>Extended term insurance</b> — the default if the owner elects nothing.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Extended term versus reduced paid-up — the one difference.",
+  "a": "<b>Extended term keeps the FACE AMOUNT</b>, for a limited time.<br><b>Reduced paid-up keeps the COVERAGE FOR LIFE</b>, at a smaller face.",
+  "w": "Same amount, less time — versus less amount, all the time.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "The five dividend options.",
+  "a": "<b>Cash</b> · <b>Reduce premium</b> · <b>Accumulate at interest</b> · <b>Paid-up additions</b> (the most commonly chosen) · <b>One-year term</b> (the 'fifth dividend option').",
+  "w": "Dividend options, nonforfeiture options and settlement options are three similar-sounding lists. Learn which items belong to which.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Are policy dividends taxable?",
+  "a": "<b>No</b> — they are a return of premium. But <em>interest earned</em> on dividends left to accumulate <b>is</b> taxable.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "The settlement options.",
+  "a": "<b>Lump sum</b> · <b>Interest only</b> · <b>Fixed period</b> · <b>Fixed amount</b> · <b>Life income (straight life)</b> · <b>Life with period certain</b> · <b>Life with refund</b> · <b>Joint and survivor</b>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Which settlement option pays the most per month?",
+  "a": "<b>Straight life income.</b> No refund, no period certain — payments stop at death.",
+  "w": "Highest payment, greatest risk. The insurer keeps whatever is unpaid.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "What is the automatic premium loan provision?",
+  "a": "Uses available <b>cash value to pay a premium</b> that would otherwise lapse the policy.",
+  "w": "Must be elected. It prevents a lapse but quietly erodes cash value and the death benefit.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Entire contract clause?",
+  "a": "The <b>policy plus the attached application</b> is the entire contract. Nothing may be incorporated by reference, and changes require an <b>executive officer's</b> approval — not the agent's.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Consideration clause?",
+  "a": "The applicant's consideration is the <b>premium plus the statements in the application</b>. The insurer's is the <b>promise to pay</b>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Insuring clause?",
+  "a": "The insurer's basic promise — it names the <b>parties, the face amount and the perils covered</b>. Usually on the first page.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Misstatement of age or gender?",
+  "a": "The benefit is <b>adjusted</b> to what the premium actually paid would have purchased at the correct age or gender.",
+  "w": "The policy is <em>not</em> voided. This is an adjustment clause, not a contest clause.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Waiver of cost of insurance?",
+  "a": "The universal life equivalent — waives the <b>monthly deduction</b> rather than a fixed premium.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Guaranteed insurability rider?",
+  "a": "The right to buy <b>additional coverage at stated option dates or events</b> with <b>no evidence of insurability</b>.",
+  "w": "Typically at ages 25, 28, 31… or on marriage or the birth of a child.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Accelerated death benefit?",
+  "a": "Pays part of the death benefit early on <b>terminal, chronic or critical illness</b>. Whatever is accelerated <b>reduces the eventual death benefit</b>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Cost of living rider?",
+  "a": "<b>Increases the face amount</b> with an inflation index, with no evidence of insurability.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Primary, contingent, tertiary beneficiary?",
+  "a": "<b>Primary</b> is first. <b>Contingent</b> takes if the primary predeceases the insured. <b>Tertiary</b> is third in line.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Revocable versus irrevocable beneficiary?",
+  "a": "<b>Revocable</b> can be changed at any time.<br><b>Irrevocable</b> cannot be changed without the beneficiary's <b>written consent</b> — and they must also consent to policy loans, assignments and surrenders.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Per stirpes versus per capita?",
+  "a": "<b>Per stirpes</b> — by branch. A deceased beneficiary's share passes to <em>their own heirs</em>.<br><b>Per capita</b> — by head. Shares divide equally among the <em>surviving named beneficiaries</em>.",
+  "w": "Stirpes = stem, so it flows down the family branch.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Common disaster / Uniform Simultaneous Death Act?",
+  "a": "If the order of death cannot be determined, the <b>insured is presumed to have died last</b>.",
+  "w": "So the proceeds pass to the <em>contingent</em> beneficiary, rather than through the primary beneficiary's estate.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Spendthrift clause?",
+  "a": "Protects proceeds from the <b>beneficiary's creditors</b> while the funds are still held by the insurer.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Absolute versus collateral assignment?",
+  "a": "<b>Absolute</b> transfers <em>all</em> ownership rights, permanently.<br><b>Collateral</b> transfers only enough to secure a debt, and reverts once the debt is repaid.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Does an assignment need the insurer's consent?",
+  "a": "<b>No — only notice.</b> But an <em>irrevocable beneficiary</em> must consent.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "What does the grace period do?",
+  "a": "Keeps the policy in force after a missed premium. <b>If the insured dies during it, the death benefit is paid minus the unpaid premium.</b>",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "How is policy loan interest handled?",
+  "a": "Charged at a rate stated in the contract. <b>Unpaid loan plus accrued interest is deducted from the death benefit.</b>",
+  "w": "A loan left long enough can lapse the policy and create a taxable event.",
+  "k": 0
+ },
+ {
+  "t": "PROV",
+  "q": "Common life insurance exclusions?",
+  "a": "<b>War or military service</b>, <b>aviation</b> other than as a fare-paying passenger, and <b>hazardous occupation or avocation</b>.",
+  "w": "Note that most modern policies do <em>not</em> exclude commercial aviation.",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "Warranty versus representation?",
+  "a": "<b>Warranty</b>: guaranteed absolutely true — any breach can void the contract.<br><b>Representation</b>: believed true to the best of one's knowledge — only a <b>material</b> misrepresentation voids it.",
+  "w": "Statements on a life application are treated as <em>representations</em>, not warranties.",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "The four characteristics of an insurance contract.",
+  "a": "<b>Adhesion</b> — take it or leave it; ambiguity is construed against the insurer.<br><b>Aleatory</b> — an unequal exchange of value.<br><b>Unilateral</b> — only the insurer makes a legally enforceable promise.<br><b>Conditional</b> — benefits depend on conditions being met.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "The four elements of a legal contract.",
+  "a": "<b>Offer and acceptance</b> · <b>Consideration</b> · <b>Competent parties</b> · <b>Legal purpose</b>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "Who makes the <i>offer</i> in an insurance contract?",
+  "a": "<b>The applicant</b>, by submitting the application with the initial premium. The insurer <b>accepts</b> by issuing the policy as applied for.",
+  "w": "If the insurer issues something different — a rated policy — that is a <em>counter-offer</em>, which the applicant must accept.",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "Conditional receipt?",
+  "a": "Given when the initial premium is paid with the application. Coverage begins as of the <b>application or medical exam date</b> — <em>if</em> the applicant proves insurable as applied for.",
+  "w": "The most heavily tested receipt. Coverage is conditional on insurability, not on approval.",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "Binding receipt?",
+  "a": "Coverage begins <b>immediately, regardless of insurability</b>, for a stated period.",
+  "w": "Rare in life insurance; common in property and casualty.",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "Attending Physician Statement?",
+  "a": "A report requested from the applicant's <b>own doctor</b>, at the <b>insurer's expense</b>, when the file needs clarification.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "Inspection report / consumer report?",
+  "a": "Investigates lifestyle, finances and reputation. Governed by the <b>Fair Credit Reporting Act</b> — the applicant must be notified that it may be obtained.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "FCRA adverse action?",
+  "a": "If a consumer report causes a <b>decline or a rating</b>, the applicant must be told and given the <b>reporting agency's name</b> so they can obtain their own file.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "Who is the field underwriter?",
+  "a": "<b>The agent.</b> Their job is to record answers accurately — <em>not</em> to help the applicant answer them.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "Who must initial a change on the application?",
+  "a": "<b>The applicant</b> — never the agent. Some insurers require a fresh application instead.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "No premium paid with the application — when does coverage begin?",
+  "a": "On <b>policy delivery</b>, when the <b>first premium is collected</b> and the applicant is <b>still in the same health</b> as stated.",
+  "w": "A statement of continued good health is usually required at delivery.",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "What must be obtained at policy delivery?",
+  "a": "The <b>premium</b> if not already paid, a <b>statement of continued good health</b> where required, and the required <b>disclosure documents</b>.",
+  "w": "Delivery starts the free look clock.",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "The agent's duties on a replacement?",
+  "a": "<b>Present and read</b> the Notice Regarding Replacement, obtain <b>both signatures</b>, <b>list every replaced policy</b>, leave <b>all sales material</b> with the applicant, and submit copies to the replacing insurer.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "Which premium mode is cheapest?",
+  "a": "<b>Annual.</b> Every more frequent mode adds cost — semi-annual, quarterly, monthly.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "APP",
+  "q": "The rating classes?",
+  "a": "<b>Preferred plus</b> · <b>Preferred</b> · <b>Standard</b> · <b>Substandard</b> (rated / table).",
+  "w": "Substandard pays a higher premium for the same coverage. It is not a decline.",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "Are life insurance death benefits taxable?",
+  "a": "<b>Generally income-tax-free</b> to the beneficiary.",
+  "w": "<em>Estate</em> tax is a separate question, and turns on who owned the policy.",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "How does cash value grow?",
+  "a": "<b>Tax-deferred</b> while it remains inside the policy.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "Are policy loans taxable?",
+  "a": "<b>No</b>, on a non-MEC policy that stays in force.",
+  "w": "They become taxable if the policy <em>lapses or is surrendered</em> with a gain — and on a MEC from the start.",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "What is a 1035 exchange?",
+  "a": "A tax-free exchange: <b>life → life</b>, <b>life → annuity</b>, <b>annuity → annuity</b>, and <b>life or annuity → qualified LTC</b>.",
+  "w": "<em>Not</em> annuity → life. That direction is not permitted.",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "Transfer for value rule?",
+  "a": "If a policy is <b>sold for value</b>, the death benefit becomes <b>taxable above the buyer's basis</b>.",
+  "w": "Exceptions: transfer to the insured, a partner of the insured, a partnership in which the insured is a partner, or a corporation in which the insured is an officer or shareholder.",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "What is the exclusion ratio?",
+  "a": "<b>Investment in the contract ÷ expected return.</b> That percentage of each annuity payment is a tax-free return of principal; the remainder is taxable interest.",
+  "w": "Once the entire basis has been recovered — the annuitant outlives life expectancy — <b>all further payments are 100% taxable</b>.",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "Qualified versus non-qualified annuity?",
+  "a": "<b>Qualified</b>: contributions are pre-tax, so there is no basis and <em>all</em> withdrawals are taxable.<br><b>Non-qualified</b>: contributions are after-tax, so basis is recovered tax-free.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "Key person insurance — tax treatment?",
+  "a": "Premiums are <b>not deductible</b>. The death benefit is generally received <b>tax-free</b> by the business.",
+  "w": "The business is owner, payor and beneficiary; the key employee is the insured.",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "Cross-purchase versus entity buy-sell?",
+  "a": "<b>Cross-purchase</b>: each owner buys a policy on every other owner — n × (n−1) policies.<br><b>Entity / stock redemption</b>: the business owns one policy per owner.",
+  "w": "Four partners: cross-purchase needs 12 policies, entity needs 4. That arithmetic is tested.",
+  "k": 0
+ },
+ {
+  "t": "TAX",
+  "q": "Section 162 executive bonus?",
+  "a": "The employer pays the premium on a policy the <b>executive owns</b>.",
+  "w": "The premium is <b>deductible to the employer</b> and <b>taxable income to the executive</b>. Simple, and no ERISA complications.",
+  "k": 0
+ },
+ {
+  "t": "HLTH",
+  "q": "What is an elimination period?",
+  "a": "A waiting period measured <b>in time</b>, at the start of a disability claim, before benefits begin.",
+  "w": "A deductible measured in days rather than dollars.",
+  "k": 0
+ },
+ {
+  "t": "HLTH",
+  "q": "Deductible, coinsurance, copay, stop-loss?",
+  "a": "<b>Deductible</b>: paid before benefits start.<br><b>Coinsurance</b>: the percentage split afterwards.<br><b>Copay</b>: a flat charge per service.<br><b>Stop-loss</b>: the out-of-pocket maximum, after which the plan pays 100%.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "HLTH",
+  "q": "HMO versus PPO versus POS?",
+  "a": "<b>HMO</b>: in-network only, gatekeeper primary care physician, lowest cost.<br><b>PPO</b>: in and out of network, no referral required.<br><b>POS</b>: hybrid — PCP gatekeeper, but out-of-network permitted at higher cost.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "HLTH",
+  "q": "The four parts of Medicare.",
+  "a": "<b>A</b> — hospital. <b>B</b> — medical. <b>C</b> — Medicare Advantage (A and B delivered through a private plan). <b>D</b> — prescription drugs.",
+  "w": "A is automatic and premium-free for most. B is voluntary and carries a premium.",
+  "k": 0
+ },
+ {
+  "t": "HLTH",
+  "q": "The standardised Medigap plans?",
+  "a": "<b>A, B, C, D, F, G, K, L, M, N.</b>",
+  "w": "<b>C and F are closed</b> to anyone newly eligible on or after 1 January 2020.",
+  "k": 0
+ },
+ {
+  "t": "HLTH",
+  "q": "How are disability income benefits taxed?",
+  "a": "<b>Who pays the premium decides.</b> Employer-paid premium → benefits are <b>taxable</b>. Employee-paid with after-tax dollars → benefits are <b>tax-free</b>.",
+  "w": "",
+  "k": 0
+ },
+ {
+  "t": "HLTH",
+  "q": "Business overhead expense insurance?",
+  "a": "Reimburses a business owner's <b>fixed business expenses</b> during disability.",
+  "w": "Premiums <b>are</b> deductible; benefits <b>are</b> taxable — the reverse of personal disability income.",
+  "k": 0
+ },
+ {
+  "t": "HLTH",
+  "q": "HDHP plus HSA?",
+  "a": "A <b>high-deductible health plan</b> paired with a tax-advantaged savings account.",
+  "w": "Contributions are deductible, growth is tax-free, and qualified withdrawals are tax-free. Non-qualified withdrawals before 65 carry a <b>20%</b> penalty.",
+  "k": 0
+ }
+]

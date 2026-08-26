@@ -1,0 +1,32 @@
+[
+ {
+  "tag": "FL",
+  "name": "Florida law",
+  "sub": "33% of the exam"
+ },
+ {
+  "tag": "PROV",
+  "name": "Policy provisions",
+  "sub": "Contract clauses"
+ },
+ {
+  "tag": "LIFE",
+  "name": "Life products",
+  "sub": "Term, whole, universal"
+ },
+ {
+  "tag": "APP",
+  "name": "Applications",
+  "sub": "Underwriting and delivery"
+ },
+ {
+  "tag": "TAX",
+  "name": "Taxation",
+  "sub": "Premiums and proceeds"
+ },
+ {
+  "tag": "HLTH",
+  "name": "Health",
+  "sub": "Disability, Medicare, LTC"
+ }
+]

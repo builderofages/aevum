@@ -1,0 +1,83 @@
+{
+ "_source": "Indicative monthly premium, level term, non-tobacco, standard-plus.",
+ "bands": [
+  [
+   25,
+   15,
+   24,
+   41
+  ],
+  [
+   30,
+   15,
+   24,
+   41
+  ],
+  [
+   35,
+   16,
+   26,
+   45
+  ],
+  [
+   40,
+   23,
+   37,
+   67
+  ],
+  [
+   45,
+   35,
+   59,
+   111
+  ],
+  [
+   50,
+   52,
+   93,
+   177
+  ],
+  [
+   55,
+   79,
+   148,
+   287
+  ],
+  [
+   60,
+   147,
+   274,
+   517
+  ]
+ ],
+ "bandFaces": [
+  250000,
+  500000,
+  1000000
+ ],
+ "over60CompoundPerYear": 1.13,
+ "floorMonthly": 11,
+ "terms": [
+  [
+   10,
+   75
+  ],
+  [
+   15,
+   70
+  ],
+  [
+   20,
+   60
+  ],
+  [
+   25,
+   55
+  ],
+  [
+   30,
+   50
+  ]
+ ],
+ "_terms_note": "[level period years, maximum issue age]"
+}
