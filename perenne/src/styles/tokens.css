@@ -4,11 +4,11 @@
  * data-theme toggle. Never define a colour only inside a dark block. */
 
 :root{
-  --pap:#FFFFFF; --ink:#0F1D2A; --navy:#042C53; --navy-deep:#04223F; --navy-mid:#1863A5;
+  --pap:#FFFFFF; --ink:#0F1D2A; --navy:#042C53; --navy-deep:#04223F; --navy-mid:#185FA5;
   --plate:#04223F; --plate-line:rgba(255,255,255,.11); --plate-dim:#A9C4DE; --plate-hi:#9CC4EC;
-  --mist:#F7FAFD; --ice:#E3EEF8; --slate:#64748B; --lede:#566376;
-  --line:#DEE5ED; --line2:#C8D5E4;
-  --ok:#1F8A5B; --warn:#9A6B12; --miss:#B4342B;
+  --mist:#F6F8FB; --ice:#E3EEF8; --slate:#9AA7B8; --lede:#5A6B82;
+  --line:#E7ECF2; --line2:#D3DCE7;
+  --ok:#22A36C; --warn:#9A6B12; --miss:#B4342B;
   --rc:1rem; --rcard:1.25rem;
   --sh-md:0 4px 12px -2px rgba(4,44,83,.10),0 2px 6px -1px rgba(4,44,83,.06);
   --sh-cta:0 4px 14px -4px rgba(4,44,83,.22);

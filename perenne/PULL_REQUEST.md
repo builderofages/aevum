@@ -60,10 +60,36 @@ overflow, quote figures reconciled against the engine, ledger filter and
 search, and the full drill cycle including box transitions, round
 completion and reload persistence. Current result: no issues.
 
+## Also in this branch
+
+**Design tokens now match the shipped site.** `perenne/src/styles/tokens.css`
+takes its values from `index.html` — Ink `#042C53`, Blue `#185FA5`, Cream
+`#F6F8FB`, Line `#E7ECF2`, Inter Tight 800 headlines at `-.03em`, Playfair
+Display italic for the second clause, JetBrains Mono labels at `.19em`.
+
+**`docs/brand.md` rewritten to describe what is actually built.** It specified
+Fraunces + Instrument Sans on warm paper with a brass accent. Nothing in the
+repo has ever used that — no Fraunces, no Instrument Sans, no `#B08D46`
+anywhere. The doc contradicted the code, so the code won and the doc now
+documents it. The voice, imagery and compliance rules were correct and are
+kept verbatim.
+
+**Name reconciled to Perenne.** `index.html` says PERENNE 54 times; the README
+and docs said Aevum. Docs now say Perenne, with the prior name noted. The repo
+slug is untouched. Neither name is USPTO-cleared — flagged in both files.
+
+**auto-ship.yml ignores `review/**`.** Any pushed non-main branch currently
+merges itself into main and deletes itself, so a branch could not be reviewed.
+That guard is the only functional change outside `perenne/`.
+
 ## Known gaps
 
 - One photograph. Two more were generated but Chrome blocked the repeat
   downloads; the build inlines whatever is in `assets/`.
-- The Perenne name has not been checked against USPTO.
+- Neither Perenne nor Aevum has been checked against USPTO.
 - Ledger entries that could not be confirmed say *fee unverified* rather
   than carrying a guessed number.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+https://claude.ai/code/session_011QWdWy8JsNynJqt78MA2bE

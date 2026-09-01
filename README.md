@@ -1,6 +1,9 @@
-# Aevum — Independent Life Insurance Agency
+# Perenne — Independent Life Insurance Agency
 
-*Aevum* (Latin): a lifetime; eternity.
+*Perenne* (Latin, from *perennis*): lasting through the years.
+
+The repo is still named `aevum`; the brand in the code is Perenne. The name has
+not been cleared against USPTO — do that before printing or filing anything.
 
 Premium digital life insurance agency site. Static HTML, no build step — runs from GitHub, deploys free on GitHub Pages or Cloudflare Pages.
 
@@ -22,10 +25,12 @@ Hard blockers before this can solicit anyone:
 
 ## Structure
 
-- `index.html` — single-file landing page (Fraunces + Instrument Sans)
+- `index.html` — single-file landing page (Inter Tight + Playfair Display)
+- `perenne/` — Perenne HQ: cover, states, quote engine, 50-state licensing ledger, and the FL 2-15 study path. Modular source, builds to one file.
 - `docs/brand.md` — brand system: colors, type, voice
 - `docs/compliance-checklist.md` — pre-launch legal checklist
 - `.github/workflows/deploy.yml` — CI: HTML validation + compliance red-flag scan
+- `.github/workflows/auto-ship.yml` — pushes to any branch except `main` and `review/**` merge themselves to main
 
 ## Non-negotiable rules baked in
 

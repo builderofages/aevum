@@ -61,7 +61,9 @@ needed. Rebuild and the page picks it up.
 id="v-<name>">` to `src/index.html.tpl`, then add the name to `VIEWS` in
 `src/js/app.js` and to `SCRIPTS` in `scripts/build.py`.
 
-**Styling** — `tokens.css` first. Colours are defined three times: the bare
+**Styling** — `tokens.css` first. Its light values are taken from the site's
+`index.html` and documented in `docs/brand.md`; change them in all three
+places or not at all. Colours are defined three times: the bare
 `:root` block (light), a `prefers-color-scheme` block, and a
 `[data-theme="dark"]` block. The last two must stay in step. Never give a
 colour its only definition inside a dark block, or the light theme

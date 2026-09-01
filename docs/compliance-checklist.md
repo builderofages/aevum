@@ -1,4 +1,4 @@
-# Aevum Pre-Launch Compliance Checklist
+# Perenne Pre-Launch Compliance Checklist
 
 Work through every item before the site accepts real traffic.
 

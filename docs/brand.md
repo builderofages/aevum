@@ -1,6 +1,8 @@
-# Aevum Brand System
+# Perenne Brand System
 
-**Name:** Aevum — Latin for "a lifetime; eternity." The philosophical term for the mode of existence between time and eternity. Pronounced **EE-vum** (AY-vum acceptable).
+**Name:** Perenne — from Latin *perennis*, "lasting through the years." Pronounced **puh-REN-ay**.
+
+*Previously Aevum.* The shipped site says PERENNE throughout; this doc and the README were still saying Aevum. Perenne is the name in the code, so it is the name here. Neither has been cleared against USPTO — do that before anything is printed or filed.
 
 **One-liner:** Life insurance with a real advisor. Decided in minutes, not months.
 
@@ -15,23 +17,36 @@
 
 ## Color
 
+Taken from the shipped `index.html`, which is the source of truth. Earlier
+revisions of this doc specified a warm-paper and brass system; nothing was
+ever built in it, and the site has been navy-on-white since. That section has
+been removed rather than left to contradict the code.
+
 | Token | Hex | Use |
 |---|---|---|
-| Ink | #12182B | primary dark (near-black navy), hero, footer bands |
-| Ink-2 | #1C2440 | elevated dark surfaces |
-| Paper | #FAF8F4 | warm off-white background (never pure white) |
-| Oat | #F1EDE4 | alternate section background |
-| Brass | #B08D46 | THE accent — rules, numerals, primary CTA. Use sparingly |
-| Brass-deep | #8F7134 | brass on light backgrounds (contrast-safe) |
-| Text | #2A2E3D | body text |
+| Ink | #042C53 | headlines, primary dark, filled CTAs |
+| Blue | #185FA5 | THE accent — mono labels, links, accent rules. Sparingly |
+| Blue-2 | #2E74C0 | hover state on blue |
+| Paper | #FFFFFF | page background |
+| Cream | #F6F8FB | alternate section background, table headers |
+| Line | #E7ECF2 | hairline rules and borders |
+| Slate | #5A6B82 | body text |
+| Muted | #9AA7B8 | captions, secondary labels |
+| Green | #22A36C | positive state only (never decorative) |
 
-Forbidden: teal, blue-purple gradients, pure #000/#FFF, more than one accent.
+Forbidden: a second accent hue, gradients, pure #000, teal, brass.
 
 ## Type
 
-- **Headlines:** Fraunces (Google Fonts, variable) — 400-600, letter-spacing -0.02em, text-wrap: balance
-- **Body/UI:** Instrument Sans — 400/500/600, 16-17px body, 1.5-1.6 line-height
-- Never: Inter-default look, all-bold walls, more than 2 families
+- **Headlines:** Inter Tight 800, letter-spacing -0.03em, line-height 1.05,
+  `text-wrap: balance`
+- **Editorial phrase:** Playfair Display italic 500/600 — used for the second
+  clause of a headline, never for a whole heading. This pairing is the
+  signature; do not drop it.
+- **Body/UI:** Inter Tight 400/500/600, 16-17px, 1.6 line-height
+- **Labels:** JetBrains Mono 500, 11px, uppercase, letter-spacing .19em, in
+  Blue, usually under a 48x3px Ink accent rule
+- Never: a third family, all-bold walls
 
 ## Imagery
 
