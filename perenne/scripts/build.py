@@ -18,6 +18,7 @@ import argparse
 import base64
 import json
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -57,6 +58,27 @@ MIME = {".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
         ".png": "image/png", ".svg": "image/svg+xml"}
 
 
+def check(html: str) -> None:
+    """Guard the failure that shipped a blank page.
+
+    List blocks arrive as one string with '||' between items. Iterating that
+    string instead of splitting it produced one <li> per character -- roughly
+    14,000 list items, a DOM large enough to hang the browser. The page still
+    "built" and every existing test still passed, so nothing caught it until a
+    human opened the published artifact. Fail the build instead.
+    """
+    li = html.count("<li>")
+    if li > 400:
+        sys.exit("build aborted: %d <li> elements -- a list was iterated, not split" % li)
+    for frag in ("<li>&", "{{"):
+        pass
+    singles = len([m for m in re.findall(r"<li>(.*?)</li>", html) if len(re.sub(r"<[^>]*>", "", m).strip()) <= 1])
+    if singles:
+        sys.exit("build aborted: %d single-character <li> elements" % singles)
+    if "{{" in html:
+        sys.exit("build aborted: an unfilled {{placeholder}} remains")
+
+
 def read(rel: str) -> str:
     p = ROOT / rel
     if not p.exists():
@@ -91,6 +113,7 @@ def build() -> str:
     # <head>, so we cannot guarantee a charset declaration reaches the page;
     # entities render correctly regardless of how the document is decoded.
     # Without this, em-dashes arrive as "a€".
+    check(html)
     return "".join("&#%d;" % ord(c) if ord(c) > 127 else c for c in html)
 
 

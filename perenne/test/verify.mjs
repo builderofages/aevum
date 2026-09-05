@@ -79,12 +79,20 @@ const page = await open(1280, 900, "light", "desk");
 for (const v of VIEWS) {
   await show(page, v);
   await page.waitForTimeout(300);
-  const chars = await page.evaluate(v => {
+  const m = await page.evaluate(v => {
     const s = document.getElementById("v-" + v);
-    return s && s.classList.contains("on") ? s.innerText.length : 0;
+    if (!s || !s.classList.contains("on")) return null;
+    return { chars: s.innerText.length, nodes: s.querySelectorAll("*").length,
+             li: s.querySelectorAll("li").length };
   }, v);
-  if (!chars) errs.push(`[view] ${v} rendered empty`);
-  log.push(`view ${v}: ${chars} chars`);
+  if (!m || !m.chars) errs.push(`[view] ${v} rendered empty`);
+  else {
+    // A blank published page was once caused by a list block exploding into
+    // ~14,000 <li> elements. Node count is the cheapest guard against that.
+    if (m.nodes > 6000) errs.push(`[view] ${v} has ${m.nodes} DOM nodes — something exploded`);
+    if (m.li > 300)     errs.push(`[view] ${v} has ${m.li} list items`);
+    log.push(`view ${v}: ${m.chars} chars, ${m.nodes} nodes, ${m.li} li`);
+  }
   await noOverflow(page, "desk-" + v);
 }
 

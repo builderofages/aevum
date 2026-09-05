@@ -1,6 +1,6 @@
 <!-- Template, not a page. Placeholders are filled by scripts/build.py.
      Named .tpl deliberately: the repo's Validate workflow runs html5validator
-     over every .html outside docs/, and a fragment with {{...}} in it fails. -->
+     over every .html outside docs/, and a fragment full of unfilled placeholders fails. -->
 <title>Perenne HQ</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
