@@ -3,19 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PERENNE · Instant Eligibility Engine</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect x=%274%27 y=%274%27 width=%2716%27 height=%2716%27 rx=%273%27 transform=%27rotate(45 12 12)%27 fill=%27%23042C53%27/%3E%3C/svg%3E">
+<title>Instant Eligibility Check | Perenne</title>
+<meta name="description" content="Answer a few questions and see which life insurance product fits, an estimated monthly range, and how much coverage your family needs. No contact info required.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#060709;--pnl:#0c0e13;--pnl2:#11141b;--ink:#F3EFE7;--mut:#9AA0AC;--mut2:#5B6480;--red:#C02A32;--red2:#E0454E;--amber:#C99A5B;--grn:#3FA46A;--line:rgba(243,239,231,.09)}
+:root{--bg:#FFFFFF;--pnl:#F6F8FB;--pnl2:#FFFFFF;--ink:#042C53;--mut:#5A6B82;--mut2:#5A6B82;--red:#042C53;--red2:#185FA5;--amber:#185FA5;--grn:#1B7F54;--line:#E7ECF2}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--ink);font-family:"Inter Tight",Inter,-apple-system,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
 .wrap{max-width:840px;margin:0 auto;padding:clamp(24px,5vw,60px) clamp(18px,4vw,34px) 100px}
-h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(28px,5vw,46px);letter-spacing:-.02em;line-height:1.05}
+h1{font-weight:800;font-size:clamp(28px,5vw,46px);letter-spacing:-.02em;line-height:1.05}
 .tag{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--amber);margin-bottom:14px}
 .sub{color:var(--mut);max-width:56ch;margin:14px 0 8px;font-size:15.5px}
 .bar{height:1px;background:var(--line);margin:26px 0}
 .step{background:var(--pnl);border:1px solid var(--line);border-radius:16px;padding:22px 22px 24px;margin:16px 0}
 .step h2{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);font-weight:600;margin-bottom:16px;display:flex;align-items:center;gap:10px}
-.step h2 .n{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;font-size:12px;align-items:center;justify-content:center;font-weight:700}
+.step h2 .n{display:inline-flex;width:24px;height:24px;border-radius:6px;background:var(--red);color:#fff;font-size:12px;align-items:center;justify-content:center;font-weight:700}
 label{display:block;font-size:13px;color:var(--mut);margin:0 0 6px}
 .row{display:flex;gap:14px;flex-wrap:wrap}
 .row>div{flex:1;min-width:150px}
@@ -24,7 +28,7 @@ input:focus,select:focus{outline:none;border-color:var(--red2)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .chip{position:relative;font-size:13px;padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:var(--pnl2);color:var(--mut);cursor:pointer;user-select:none;transition:.15s}
 .chip:hover{border-color:var(--mut2);color:var(--ink)}
-.chip.on{background:rgba(192,42,50,.16);border-color:var(--red2);color:#fff}
+.chip.on{background:#E3EEF8;border-color:var(--red2);color:var(--ink)}
 .chip input{position:absolute;opacity:0;pointer-events:none}
 .hint{font-size:12px;color:var(--mut2);margin-top:8px}
 .grp-lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut2);margin:16px 0 8px}
@@ -33,18 +37,18 @@ button.go:hover{background:var(--red2)}
 /* RESULT */
 #out{display:none;margin-top:30px}
 .verdict{border-radius:18px;padding:26px;border:1px solid var(--line);position:relative;overflow:hidden}
-.verdict.approve{background:linear-gradient(135deg,rgba(63,164,106,.14),rgba(63,164,106,.03));border-color:rgba(63,164,106,.4)}
-.verdict.refer{background:linear-gradient(135deg,rgba(201,154,91,.14),rgba(201,154,91,.03));border-color:rgba(201,154,91,.4)}
-.verdict.gi{background:linear-gradient(135deg,rgba(192,42,50,.14),rgba(192,42,50,.03));border-color:rgba(192,42,50,.4)}
+.verdict.approve{background:#F1F8F4;border-color:rgba(27,127,84,.4)}
+.verdict.refer{background:#F6F8FB;border-color:#D3DCE7}
+.verdict.gi{background:#F6F8FB;border-color:#D3DCE7}
 .vk{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--mut)}
-.vh{font-family:Georgia,serif;font-size:clamp(24px,4vw,34px);margin:6px 0 4px;letter-spacing:-.01em}
+.vh{font-weight:800;font-size:clamp(24px,4vw,34px);margin:6px 0 4px;letter-spacing:-.01em}
 .vh .em{color:var(--amber)}
 .vmsg{color:var(--mut);font-size:15px;max-width:60ch}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:18px 0}
 .card{background:var(--pnl);border:1px solid var(--line);border-radius:14px;padding:16px}
 .card .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut2);margin-bottom:7px}
-.card .v{font-family:Georgia,serif;font-size:26px;letter-spacing:-.01em}
-.card .v small{font-size:14px;color:var(--mut);font-family:Inter}
+.card .v{font-weight:700;font-size:26px;letter-spacing:-.01em}
+.card .v small{font-size:14px;color:var(--mut)}
 .card .d{font-size:12.5px;color:var(--mut);margin-top:5px}
 .detail{background:var(--pnl);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:14px}
 .detail h3{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
@@ -57,11 +61,21 @@ button.go:hover{background:var(--red2)}
 .disc{font-size:11.5px;color:var(--mut2);margin-top:20px;line-height:1.5}
 .reset{display:inline-block;margin-top:16px;color:var(--mut);font-size:13px;text-decoration:underline;cursor:pointer;background:none;border:none}
 a{color:var(--red2)}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+.top .home{font-weight:800;font-size:20px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.top .back{font-size:14px;font-weight:600;color:var(--mut);text-decoration:none;padding:6px 0}
+.top .back:hover{color:var(--ink)}
+select#goal{max-width:100%}
+.err{color:#B4342B;font-size:14px;margin-top:14px}
+button.go:disabled{opacity:.6;cursor:default}
+:focus-visible{outline:2px solid var(--red2);outline-offset:2px}
+input:focus,select:focus{outline:2px solid var(--red2);outline-offset:1px}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="tag">PERENNE · Instant Eligibility Engine</div>
+  <div class="top"><a class="home" href="index.html">Perenne</a><a class="back" href="index.html">&larr; Back to home</a></div>
+  <div class="tag">Instant eligibility check</div>
   <h1>See what you qualify for — <span style="font-style:italic">before</span> anyone calls you.</h1>
   <p class="sub">Answer honestly. This runs the same first-pass logic a carrier's accelerated-underwriting engine uses — build, tobacco, health knockouts, and condition dispositions across FL, MD, VA &amp; PA — and returns a real routing decision, the product that fits, an estimated monthly range, and the coverage amount your family actually needs. No contact info required to see your result.</p>
   <div class="bar"></div>
@@ -70,14 +84,14 @@ a{color:var(--red2)}
     <div class="step">
       <h2><span class="n">1</span> About you</h2>
       <div class="row">
-        <div><label>Age</label><input id="age" type="number" min="18" max="89" placeholder="e.g. 42"></div>
-        <div><label>Sex (for rate class)</label><select id="sex"><option value="M">Male</option><option value="F">Female</option></select></div>
-        <div><label>State</label><select id="state"><option value="FL">Florida</option><option value="MD">Maryland</option><option value="VA">Virginia</option><option value="PA">Pennsylvania</option></select></div>
+        <div><label for="age">Age</label><input id="age" type="number" min="18" max="89" placeholder="e.g. 42"></div>
+        <div><label for="sex">Sex (for rate class)</label><select id="sex"><option value="M">Male</option><option value="F">Female</option></select></div>
+        <div><label for="state">State</label><select id="state"><option value="FL">Florida</option><option value="MD">Maryland</option><option value="VA">Virginia</option><option value="PA">Pennsylvania</option></select></div>
       </div>
       <div class="row" style="margin-top:14px">
-        <div><label>Height</label><div style="display:flex;gap:8px"><select id="ft"></select><select id="in"></select></div></div>
-        <div><label>Weight (lbs)</label><input id="wt" type="number" min="70" max="500" placeholder="e.g. 190"></div>
-        <div><label>Nicotine / tobacco</label><select id="tob"><option value="never">Never / 5+ yrs ago</option><option value="quit">Quit 1–5 yrs ago</option><option value="recent">Used in last 12 mo</option><option value="cigar">Occasional cigars only</option><option value="mj">Marijuana only</option></select></div>
+        <div><label id="height-lbl">Height</label><div style="display:flex;gap:8px"><select id="ft" aria-labelledby="height-lbl" aria-label="Height, feet"></select><select id="in" aria-label="Height, inches"></select></div></div>
+        <div><label for="wt">Weight (lbs)</label><input id="wt" type="number" min="70" max="500" placeholder="e.g. 190"></div>
+        <div><label for="tob">Nicotine / tobacco</label><select id="tob"><option value="never">Never / 5+ yrs ago</option><option value="quit">Quit 1–5 yrs ago</option><option value="recent">Used in last 12 mo</option><option value="cigar">Occasional cigars only</option><option value="mj">Marijuana only</option></select></div>
       </div>
     </div>
 
@@ -93,17 +107,17 @@ a{color:var(--red2)}
     <div class="step">
       <h2><span class="n">3</span> What you're protecting (for your coverage amount)</h2>
       <div class="row">
-        <div><label>Annual income</label><input id="inc" type="number" placeholder="e.g. 70000"></div>
-        <div><label>Mortgage balance</label><input id="mort" type="number" placeholder="e.g. 250000"></div>
-        <div><label>Other debt</label><input id="debt" type="number" placeholder="e.g. 30000"></div>
+        <div><label for="inc">Annual income</label><input id="inc" type="number" placeholder="e.g. 70000"></div>
+        <div><label for="mort">Mortgage balance</label><input id="mort" type="number" placeholder="e.g. 250000"></div>
+        <div><label for="debt">Other debt</label><input id="debt" type="number" placeholder="e.g. 30000"></div>
       </div>
       <div class="row" style="margin-top:14px">
-        <div><label>Children to support</label><input id="kids" type="number" min="0" max="12" placeholder="e.g. 2"></div>
-        <div><label>Years of income to replace</label><input id="yrs" type="number" placeholder="default 10"></div>
-        <div><label>Coverage you already have</label><input id="have" type="number" placeholder="e.g. 0"></div>
+        <div><label for="kids">Children to support</label><input id="kids" type="number" min="0" max="12" placeholder="e.g. 2"></div>
+        <div><label for="yrs">Years of income to replace</label><input id="yrs" type="number" placeholder="default 10"></div>
+        <div><label for="have">Coverage you already have</label><input id="have" type="number" placeholder="e.g. 0"></div>
       </div>
       <p class="hint">Main goal? &nbsp;
-        <select id="goal" style="width:auto;display:inline-block;margin-top:6px">
+        <select id="goal" aria-label="Main goal" style="width:auto;display:inline-block;margin-top:6px">
           <option value="income">Replace my income / protect my family</option>
           <option value="mortgage">Pay off the mortgage</option>
           <option value="final">Cover my funeral / final expenses</option>
@@ -113,6 +127,7 @@ a{color:var(--red2)}
     </div>
 
     <button class="go" type="submit">Run my instant decision →</button>
+    <p class="err" id="formErr" role="alert" hidden></p>
   </form>
 
   <div id="out"></div>
@@ -175,9 +190,17 @@ document.querySelectorAll('.chip input').forEach(cb=>cb.addEventListener('change
 /* ---------- ENGINE ---------- */
 document.getElementById('f').addEventListener('submit',e=>{
  e.preventDefault();
- const age=+document.getElementById('age').value||40, sex=document.getElementById('sex').value,
+ const err=document.getElementById('formErr');
+ const ageRaw=document.getElementById('age').value.trim(), wtRaw=document.getElementById('wt').value.trim();
+ const ageIn=+ageRaw, wtIn=+wtRaw;
+ if(!ageRaw || !wtRaw || ageIn<18 || ageIn>89 || wtIn<70 || wtIn>500){
+   err.textContent=!ageRaw||!wtRaw ? 'Enter your age and weight to see a result.' : 'Enter an age from 18 to 89 and a weight from 70 to 500 lbs.';
+   err.hidden=false; document.getElementById(!ageRaw||ageIn<18||ageIn>89?'age':'wt').focus(); return;
+ }
+ err.hidden=true;
+ const age=ageIn, sex=document.getElementById('sex').value,
   state=document.getElementById('state').value,
-  hin=(+ftSel.value)*12+(+inSel.value), wt=+document.getElementById('wt').value||180,
+  hin=(+ftSel.value)*12+(+inSel.value), wt=wtIn,
   tob=document.getElementById('tob').value, goal=document.getElementById('goal').value,
   inc=+document.getElementById('inc').value||0, mort=+document.getElementById('mort').value||0,
   debt=+document.getElementById('debt').value||0, kids=+document.getElementById('kids').value||0,
@@ -198,15 +221,20 @@ document.getElementById('f').addEventListener('submit',e=>{
  let verdict, product, prodLabel, cls='standard', reasons=[], notes=[];
  const buildDeclineBMI = b>=43, buildTableBMI = b>=33 && b<43;
 
- if(koHit.length){
+ const giEligible = age>=50 && age<=85; // guaranteed issue is generally issued from about age 50 to 85
+ if(koHit.length && !giEligible){
+   verdict='refer'; product='gi'; prodLabel='Specialist review';
+   reasons.push("A serious-health answer means medically-underwritten plans would likely decline. Guaranteed issue is generally only available from about age 50 to 85, so at " + age + " a licensed advisor needs to review which carriers, if any, will consider you.");
+ } else if(koHit.length){
    verdict='gi'; product='gi'; prodLabel='Guaranteed Issue Whole Life';
-   reasons.push("A serious-health answer means medically-underwritten plans would decline — so we route you to guaranteed acceptance, where you cannot be turned down.");
+   reasons.push("A serious-health answer means medically-underwritten plans would decline — so we route you to guaranteed issue, which asks no health questions.");
    notes.push("2–3 year graded benefit (premiums + interest refunded if natural death occurs in that window; accidents covered from day one).");
    notes.push("No exam, no health questions. Up to ~$25,000 coverage.");
  } else if(goal==='final' || age>=70){
    // final expense track
    const worst=condHit.reduce((w,c)=>({preferred:0,standard:1,approve:1,rated:2}[c.s]>({preferred:0,standard:1,approve:1,rated:2}[w])?c.s:w),'approve');
-   if(buildDeclineBMI){verdict='gi';product='gi';prodLabel='Guaranteed Issue Whole Life';reasons.push("Build is above simplified-issue limits, so we route to guaranteed acceptance.");}
+   if(buildDeclineBMI && !giEligible){verdict='refer';product='final';prodLabel='Specialist review';reasons.push("Build is above simplified-issue limits, and guaranteed issue is generally only available from about age 50 to 85, so a licensed advisor needs to review your options.");}
+   else if(buildDeclineBMI){verdict='gi';product='gi';prodLabel='Guaranteed Issue Whole Life';reasons.push("Build is above simplified-issue limits, so we route to guaranteed issue.");}
    else{verdict='approve';product='final';prodLabel='Final Expense (Simplified Issue) Whole Life';
      reasons.push("Simplified issue — health questions only, no medical exam. Level (day-one) death benefit.");
      if(worst==='rated'){cls='rated';notes.push("One condition may move you to a graded plan at some carriers; we shop the most lenient one.");}}
@@ -219,13 +247,14 @@ document.getElementById('f').addEventListener('submit',e=>{
    const map={preferred:0,standard:1,rated:2,postpone:3};
    condHit.forEach(c=>{dispScore=Math.max(dispScore, map[c.t]);});
    if(buildTableBMI)dispScore=Math.max(dispScore,2);
-   if(buildDeclineBMI){verdict='gi';product='gi';prodLabel='Guaranteed Issue Whole Life';reasons.push("Build is above fully-underwritten limits — routing to guaranteed acceptance.");}
+   if(buildDeclineBMI && !giEligible){verdict='refer';product='term';prodLabel='Specialist review';reasons.push("Build is above fully-underwritten limits, and guaranteed issue is generally only available from about age 50 to 85, so a licensed advisor needs to review your options.");}
+   else if(buildDeclineBMI){verdict='gi';product='gi';prodLabel='Guaranteed Issue Whole Life';reasons.push("Build is above fully-underwritten limits — routing to guaranteed issue.");}
    else if(dispScore>=2){verdict='refer';cls='rated';reasons.push("A rated condition or build means a carrier will likely offer coverage at a table rating — a human underwriter reviews for the best class. Still very much insurable.");}
    else{verdict='approve';cls=dispScore===0&&b<28&&!smokerClass?'preferred':'standard';
      if(age<=60 && needRound<=1000000){reasons.push("Clean profile for accelerated underwriting — most carriers can issue with no medical exam, often same-day.");product = (product==='term')?'noexam':product;prodLabel=(product==='noexam')?'No-Exam Term Life':prodLabel;}
      else reasons.push("Strong profile; a brief exam or accelerated path applies at this coverage level.");}
  }
- if(smokerClass)notes.push("Priced at tobacco/smoker rates (nicotine use within 12 months). Non-tobacco rates unlock 12 months after your last use.");
+ if(smokerClass)notes.push("Priced at tobacco/smoker rates (nicotine use within 12 months). Non-tobacco rates generally become available 12 months after your last use.");
  if(tob==='cigar')notes.push("Occasional cigars can still qualify for non-tobacco rates at select carriers with a negative cotinine test.");
  if(tob==='mj')notes.push("Marijuana-only use is treated as non-tobacco by many of our carriers.");
 
@@ -234,18 +263,19 @@ document.getElementById('f').addEventListener('submit',e=>{
  let base = rate(product,age)*(face/1000)*classMult[cls==='preferred'?'preferred':cls==='rated'?'rated':'standard'];
  if(tobacco)base*=tobMult(product);
  if(sex==='F')base*=0.88;
- const lo=Math.max(9,Math.round(base*0.82)), hi=Math.round(base*1.25);
+ const lo=Math.max(9,Math.round(base*0.82)), hi=Math.max(lo+1,Math.round(base*1.25));
  const faceFmt = '$'+face.toLocaleString();
  const finalTrack = (product==='final'||product==='gi');
  const showNeed = finalTrack ? face : needRound; // final-expense track shows burial-sized need, not income replacement
 
  /* --- render --- */
- const vLabel = verdict==='approve'?'Likely Approved':verdict==='refer'?'Insurable — Referred for Best Rate':'Guaranteed Acceptance';
+ const specialist = prodLabel==='Specialist review';
+ const vLabel = verdict==='approve'?'Likely Approved':verdict==='refer'?'Insurable — Referred for Best Rate':'Guaranteed Issue';
  const vClass = verdict;
  const iconOk='✓',iconWarn='◆';
  let html = `<div class="verdict ${vClass}">
    <div class="vk">Instant decision</div>
-   <div class="vh">${verdict==='approve'?'You\'re <span class="em">likely approved</span>.':verdict==='refer'?'You\'re <span class="em">insurable</span> — one quick review.':'You <span class="em">cannot be turned down</span>.'}</div>
+   <div class="vh">${verdict==='approve'?'You\'re <span class="em">likely approved</span>.':verdict==='refer'?(specialist?'This one needs <span class="em">a licensed advisor</span>.':'You\'re <span class="em">insurable</span> — one quick review.'):'No health questions — <span class="em">within the eligible ages</span>.'}</div>
    <div class="vmsg">${reasons[0]}</div>
  </div>
  <div class="cards">
@@ -259,7 +289,7 @@ document.getElementById('f').addEventListener('submit',e=>{
    <div style="margin-bottom:10px">
      <span class="pill ${cls==='rated'?'warn':'ok'}">${cls.toUpperCase()} class</span>
      <span class="pill ${b>=33?'warn':'ok'}">BMI ${b.toFixed(1)}</span>
-     <span class="pill ${smokerClass?'warn':'ok'}">${smokerClass?'Tobacco':'Non-tobacco'}</span>
+     <span class="pill ${tobacco?'warn':'ok'}">${tobacco?'Tobacco':'Non-tobacco'}</span>
      <span class="pill">${state} free-look: ${FREELOOK[state]} days</span>
      ${koHit.length?'<span class="pill warn">'+koHit.length+' knockout answer(s)</span>':''}
    </div>`;
@@ -279,14 +309,9 @@ document.getElementById('f').addEventListener('submit',e=>{
 
  // next step
  html+=`<div class="detail"><h3>Your next step</h3>
-   <div class="li"><span class="ic">1</span><span>A licensed PERENNE advisor confirms this with the live carrier that fits you best — we shop 40+ so you don't overpay.</span></div>
-   <div class="li"><span class="ic">2</span><span>${verdict==='gi'?'Guaranteed-acceptance application — no exam, no health questions.':verdict==='approve'&&(product==='noexam'||product==='final')?'No-exam application — often a same-day decision.':'A brief review (and possibly a quick exam) locks your rate.'}</span></div>
+   <div class="li"><span class="ic">1</span><span>A PERENNE advisor confirms this with the live carrier that fits you best — we shop 40+ so you don't overpay.</span></div>
+   <div class="li"><span class="ic">2</span><span>${verdict==='gi'?'Guaranteed-issue application — no exam, no health questions.':verdict==='approve'&&(product==='noexam'||product==='final')?'No-exam application — often a same-day decision.':'A brief review (and possibly a quick exam) locks your rate.'}</span></div>
    <div class="li"><span class="ic">3</span><span>You have a ${FREELOOK[state]}-day free look in ${({FL:'Florida',MD:'Maryland',VA:'Virginia',PA:'Pennsylvania'})[state]} — full refund if you change your mind. No risk to start.</span></div>
-   <button class="go" style="margin-top:18px" onclick="document.getElementById('lead').scrollIntoView({behavior:'smooth'})">Lock in this rate →</button>
- </div>
- <div id="lead" class="detail"><h3>Send my result to an advisor</h3>
-   <div class="row"><div><label>First name</label><input placeholder="First name"></div><div><label>Phone</label><input placeholder="(000) 000-0000"></div></div>
-   <p class="hint">Demo form — wire to your CRM (GoHighLevel) + TrustedForm consent capture before launch. By submitting, the lead consents to contact (TCPA/FTSA-compliant checkbox goes here).</p>
  </div>`;
 
  const out=document.getElementById('out'); out.innerHTML=html; out.style.display='block';
