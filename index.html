@@ -4,7 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Perenne — Life insurance for every part of your life | FL · MD · VA · PA</title>
-<meta name="description" content="Perenne is a modern life insurance agency for Florida, Maryland, Virginia & Pennsylvania. Term, whole, final expense — no exam for most, a real estimate in minutes, one advisor for life.">
+<meta name="description" content="Perenne is an independent life insurance agency being built for Florida, Maryland, Virginia & Pennsylvania. Term, whole, final expense — no exam for most, a real estimate in minutes, one advisor for life.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Perenne — Life insurance for every part of your life">
+<meta property="og:description" content="Independent life insurance for Florida, Maryland, Virginia & Pennsylvania. Term, whole, final expense, and an estimate in about two minutes.">
+<meta property="og:image" content="assets/family-porch.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect x=%274%27 y=%274%27 width=%2716%27 height=%2716%27 rx=%273%27 transform=%27rotate(45 12 12)%27 fill=%27%23042C53%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Playfair+Display:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -43,6 +48,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .nright{display:flex;align-items:center;gap:18px}
 .navbtn{background:var(--ink);color:#fff;padding:11px 20px;border-radius:10px;font-weight:700;font-size:14.5px}
 @media(max-width:920px){.nlinks{display:none}}
+@media(max-width:560px){.nright .mono{display:none}.navbtn{white-space:nowrap}}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 /* hero */
 .hero{padding:130px 0 70px}
 .hero .row{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}
@@ -54,7 +61,7 @@ h1.hh .s b{font-weight:600;color:var(--blue)}
 .hsub b{color:var(--ink);font-weight:600}
 .hcta{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .hinline{display:flex;gap:18px;margin-top:26px;flex-wrap:wrap}
-.hinline a{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14.5px;color:var(--slate)}
+.hinline a{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14.5px;color:var(--slate);padding:6px 0}
 .hinline a .g{width:6px;height:6px;background:var(--green);border-radius:50%}
 .hinline a:hover{color:var(--ink)}
 /* interactive widget */
@@ -68,7 +75,7 @@ h1.hh .s b{font-weight:600;color:var(--blue)}
 .seg button{flex:1;min-width:60px;border:1px solid var(--line);background:#fff;border-radius:9px;padding:10px 8px;font-family:inherit;font-size:13.5px;font-weight:600;color:var(--slate);cursor:pointer;transition:.15s}
 .seg button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .seg button:hover:not(.on){border-color:var(--ink);color:var(--ink)}
-.drange{width:100%;-webkit-appearance:none;height:5px;border-radius:5px;background:var(--line);outline:none}
+.drange{width:100%;-webkit-appearance:none;height:24px;background:transparent;background-image:linear-gradient(var(--line),var(--line));background-size:100% 5px;background-repeat:no-repeat;background-position:center;border-radius:5px;background:var(--line);outline:none}
 .drange::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--ink);cursor:pointer;box-shadow:0 2px 8px rgba(4,44,83,.4)}
 .dresult{margin-top:20px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-end}
 .dresult .l .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--slate)}
@@ -227,9 +234,8 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
 </style>
 </head>
 <body>
-<div id="prog"></div>
 <nav>
-  <a class="brand" href="/"><span class="mk"></span>Perenne</a>
+  <a class="brand" href="index.html"><span class="mk"></span>Perenne</a>
   <div class="nlinks">
     <a href="term-life-insurance.html">Term</a>
     <a href="whole-life-insurance.html">Whole Life</a>
@@ -241,13 +247,11 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
 </nav>
 
 <header class="hero">
-  <div class="aurora"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
   <div class="wrap row">
     <div>
       <div class="badges">
-        <span class="pill"><span class="g"></span>Licensed · FL · MD · VA · PA</span>
-        <span class="pill ghost">For families</span>
-      </div>
+        <span class="pill"><span class="g"></span>Pre-licence · FL 2-15 in progress</span>
+              </div>
       <h1 class="hh">Life insurance for every part of your life.
         <span class="s">We start with the ones who'd <b>struggle without you.</b></span>
       </h1>
@@ -261,28 +265,14 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
         <a href="underwriting-engine.html"><span class="g"></span>Instant estimate</a>
         <a href="#products"><span class="g"></span>Compare plans</a>
       </div>
-      <div class="rate">
-        <span class="stars">★★★★★</span>
-        <span class="rt">4.9/5 <span>· 1,200+ families protected</span></span>
-        <span class="dv"></span>
-        <span class="lic"><span class="g"></span>Licensed FL · MD · VA · PA</span>
-      </div>
     </div>
     <!-- hero photography -->
     <div class="heroart rv">
-      <div class="frame"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_342M7OMJEmtQi5ZXBKPVqJZUjCn/hf_20260722_234842_8a16c3e1-d709-4dda-8595-8b8fbd6c99c0.png" alt="A family protected across generations" fetchpriority="high"></div>
-      <div class="float"><div><div class="fv">$24<small>/mo</small></div></div><span class="fb">✓ Likely approved</span></div>
-      <div class="badge2"><b>24–48h</b><span>most decisions</span></div>
+      <div class="frame"><img src="assets/family-porch.webp" width="1600" height="1067" alt="A family protected across generations" fetchpriority="high"></div>
     </div>
   </div>
 </header>
 
-<div class="trust" aria-hidden="true">
-  <div class="tk">
-    <span>Rated A / A+ carriers</span><i>●</i><span><b>Mutual of Omaha</b></span><i>●</i><span>Foresters</span><i>●</i><span><b>Americo</b></span><i>●</i><span>SBLI</span><i>●</i><span><b>Ethos</b></span><i>●</i><span>Corebridge</span><i>●</i><span><b>Transamerica</b></span><i>●</i><span>Legal &amp; General</span><i>●</i><span><b>Prudential</b></span><i>●</i><span>Aetna</span><i>●</i>
-    <span>Rated A / A+ carriers</span><i>●</i><span><b>Mutual of Omaha</b></span><i>●</i><span>Foresters</span><i>●</i><span><b>Americo</b></span><i>●</i><span>SBLI</span><i>●</i><span><b>Ethos</b></span><i>●</i><span>Corebridge</span><i>●</i><span><b>Transamerica</b></span><i>●</i><span>Legal &amp; General</span><i>●</i><span><b>Prudential</b></span><i>●</i><span>Aetna</span><i>●</i>
-  </div>
-</div>
 
 <section id="estimate">
   <div class="wrap split">
@@ -297,11 +287,11 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
       </ul>
     </div>
     <div class="demo rv d1">
-      <div class="dtop"><span class="pill"><span class="g"></span>Live · Free</span><span class="mono">Instant estimate</span></div>
+      <div class="dtop"><span class="mono">Free · no contact info</span><span class="mono">Instant estimate</span></div>
       <h3>What would it cost to cover you?</h3>
       <p class="lead">Move the slider — a real ballpark, right now.</p>
       <div class="dfield">
-        <label>Your age — <b id="ageOut" style="color:var(--ink)">35</b></label>
+        <label for="age">Your age — <b id="ageOut" style="color:var(--ink)">35</b></label>
         <input class="drange" id="age" type="range" min="18" max="80" value="35">
       </div>
       <div class="dfield">
@@ -365,7 +355,7 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
 </section>
 
 <section class="bleed" style="padding:0">
-  <img class="bg" src="https://d8j0ntlcm91z4.cloudfront.net/user_342M7OMJEmtQi5ZXBKPVqJZUjCn/hf_20260722_234853_0259e7b7-7c16-4433-8f5d-36524788676e.png" alt="A father and daughter walking together at golden hour">
+  <img class="bg" src="assets/family-porch.webp" alt="Three generations of a family together on a porch" loading="lazy">
   <div class="wrap inr">
     <div class="eyebrow mono">Why it matters</div>
     <h2>Someone is counting on you <span class="s">to have thought of this.</span></h2>
@@ -376,7 +366,7 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
 
 <section>
   <div class="wrap split rev">
-    <div class="art rv"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_342M7OMJEmtQi5ZXBKPVqJZUjCn/hf_20260722_234850_10047cf9-573e-476b-b477-9064f864048e.png" alt="A trusted PERENNE advisor reviewing coverage with a couple"></div>
+    <div class="art rv"><img src="assets/advisor-meeting.webp" alt="An advisor reviewing coverage with a couple" loading="lazy" width="1600" height="1067"></div>
     <div class="txt">
       <div class="klbl mono rv">A real advisor, not a call center</div>
       <h2 class="big rv">Independent. On your side. <span class="s">For life.</span></h2>
@@ -412,7 +402,6 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
 <section>
   <div class="wrap">
     <div class="band">
-      <div class="aurora"><span class="a1"></span><span class="a2"></span></div>
       <h2>See your decision <span class="s">in about two minutes.</span></h2>
       <p>No contact info needed to get your result. Instant eligibility, the plan that fits, an estimated monthly range, and the coverage your family actually needs.</p>
       <a class="btn green" href="underwriting-engine.html" style="position:relative">Run my instant eligibility <span class="ar">→</span></a>
@@ -420,37 +409,13 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
   </div>
 </section>
 
-<section class="alt">
-  <div class="wrap center">
-    <div class="klbl mono rv">Families we protect</div>
-    <h2 class="big rv">Real people. <span class="s">Real peace of mind.</span></h2>
-    <div class="testis" style="text-align:left">
-      <div class="testi rv">
-        <span class="stars">★★★★★</span>
-        <p>“I put this off for years thinking it'd be a hassle. Perenne had me approved with no exam in two days — and actually explained what I was buying.”</p>
-        <div class="who"><span class="av">JM</span><div><b>Jenna M.</b><span>Tampa, FL · Term Life</span></div></div>
-      </div>
-      <div class="testi rv d1">
-        <span class="stars">★★★★★</span>
-        <p>“After my dad passed, I saw what no coverage does to a family. My advisor sized exactly what we needed — nothing oversold. Worth every minute.”</p>
-        <div class="who"><span class="av">DR</span><div><b>David R.</b><span>Richmond, VA · Whole Life</span></div></div>
-      </div>
-      <div class="testi rv d2">
-        <span class="stars">★★★★★</span>
-        <p>“I have diabetes and figured I'd get declined everywhere. They found a plan that took me at a fair rate. I finally stopped worrying about my kids.”</p>
-        <div class="who"><span class="av">SL</span><div><b>Sandra L.</b><span>Baltimore, MD · Final Expense</span></div></div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section>
-  <div class="wrap founder">
-    <div class="art rv"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_342M7OMJEmtQi5ZXBKPVqJZUjCn/hf_20260722_234921_03ec64e5-3d62-4daf-9bad-55c379fa31f9.png" alt="The founder of Perenne"></div>
+  <div class="wrap founder" style="grid-template-columns:1fr;max-width:860px">
     <div>
       <div class="klbl mono rv">From the founder</div>
       <blockquote class="rv">“I started Perenne because buying life insurance shouldn't feel like a used-car lot. You deserve a straight number, an honest recommendation, and one person who actually picks up the phone.”</blockquote>
-      <div class="sig rv d1">— Founder, Perenne<span>Licensed life insurance agent · FL · MD · VA · PA</span></div>
+      <div class="sig rv d1">— Founder, Perenne<span>Florida 2-15 licence in progress</span></div>
     </div>
   </div>
 </section>
@@ -473,7 +438,7 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <a class="brand" href="/"><span class="mk"></span>Perenne</a>
+        <a class="brand" href="index.html"><span class="mk"></span>Perenne</a>
         <p style="color:var(--slate);font-size:14.5px;margin-top:14px;max-width:34ch">Perenne (Latin, <em>perennis</em>): everlasting. A modern life insurance agency for families in Florida, Maryland, Virginia &amp; Pennsylvania.</p>
       </div>
       <div><h4>Coverage</h4><ul>
@@ -487,10 +452,9 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
       <div><h4>Company</h4><ul>
         <li><a href="underwriting-engine.html">Instant Eligibility</a></li>
         <li><a href="#answers">Answers</a></li>
-        <li><a href="#">Licensing &amp; Disclosures</a></li>
-      </ul></div>
+              </ul></div>
     </div>
-    <p class="legal">[DRAFT — working name PERENNE; verify domain/trademark before use.] Perenne Insurance Group LLC is an independent insurance agency, not an insurer. Insurance products are offered through licensed third-party carriers; all guarantees are subject to the claims-paying ability of the issuing carrier. Any figure shown is an illustrative estimate based solely on information you provide, and is not an offer, quote, bind, or approval. Eligibility and final rates are determined by the issuing carrier through underwriting. Licensed in FL (resident), MD, VA, PA. Products offered only to residents of states where the agency is licensed. We are compensated by carrier commissions. © 2026 Perenne Insurance Group LLC.</p>
+    <p class="legal">Perenne Insurance Group LLC is an independent insurance agency, not an insurer. Insurance products are offered through licensed third-party carriers; all guarantees are subject to the claims-paying ability of the issuing carrier. Any figure shown is an illustrative estimate based solely on information you provide, and is not an offer, quote, bind, or approval. Eligibility and final rates are determined by the issuing carrier through underwriting. Licensing is in progress; no policy is sold before the licence and a carrier appointment are in place. Products offered only to residents of states where the agency is licensed. We are compensated by carrier commissions. © 2026 Perenne Insurance Group LLC.</p>
   </div>
 </footer>
 
@@ -510,7 +474,7 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
   const s={v:+price.textContent||val};const t0=performance.now(),from=s.v;
   (function anim(t){const p=Math.min((t-t0)/450,1);price.textContent=Math.round(from+(val-from)*p);if(p<1)requestAnimationFrame(anim);})(performance.now());
   const covTxt=cov>=1000?'$'+cov.toLocaleString():'$'+cov;
-  if(goal==='final'){vtag.textContent=a>=75?'✓ Guaranteed acceptance':'✓ Likely approved';vsub.textContent='for '+covTxt+' · no exam';}
+  if(goal==='final'){vtag.textContent=a>=75?'✓ Guaranteed issue':'✓ Likely approved';vsub.textContent='for '+covTxt+' · no exam';}
   else{vtag.textContent=a<=60?'✓ Likely approved':'✓ Insurable';vsub.textContent='for '+covTxt+(a<=60?' · no exam for most':' · quick review');}
  }
  age.addEventListener('input',calc);
@@ -522,33 +486,6 @@ footer ul{list-style:none}footer li{margin-bottom:9px}footer a{color:var(--slate
 /* reveal + count up */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.14,rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-/* scroll progress bar */
-const prog=document.getElementById('prog');
-/* parallax targets: hero demo card + aurora + section headings */
-const pxEls=[...document.querySelectorAll('[data-px]')];
-let ticking=false;
-function onScroll(){
-  const sc=window.scrollY,h=document.documentElement.scrollHeight-window.innerHeight;
-  prog.style.width=(h>0?(sc/h*100):0)+'%';
-  const demo=document.querySelector('.demo');if(demo&&sc<900)demo.style.transform='translateY('+(sc*-0.05)+'px)';
-  document.querySelectorAll('.aurora').forEach(a=>{a.style.transform='translateY('+(sc*0.06)+'px)';});
-  ticking=false;
-}
-addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(onScroll);ticking=true;}},{passive:true});onScroll();
-/* magnetic buttons */
-document.querySelectorAll('.btn.ink,.btn.green,.navbtn').forEach(b=>{
-  b.classList.add('mag');
-  b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.28)+'px)';});
-  b.addEventListener('mouseleave',()=>{b.style.transform='';});
-});
-/* tilt product cards */
-document.querySelectorAll('.pcard').forEach(c=>{
-  c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();const rx=((e.clientY-r.top)/r.height-.5)*-5,ry=((e.clientX-r.left)/r.width-.5)*5;c.style.transform='translateY(-4px) perspective(700px) rotateX('+rx+'deg) rotateY('+ry+'deg)';});
-  c.addEventListener('mouseleave',()=>{c.style.transform='';});
-});
-function cu(el,to,dur){if(!el)return;let s=null;requestAnimationFrame(function f(t){if(!s)s=t;const p=Math.min((t-s)/dur,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);});}
-const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cu(document.getElementById('n1'),40,1000);cu(document.getElementById('n2'),24,1000);cu(document.getElementById('n3'),0,500);cu(document.getElementById('n4'),14,1000);so.disconnect();}}),{threshold:.5});
-const sEl=document.querySelector('.stats');if(sEl)so.observe(sEl);
 </script>
 </body>
 </html>
