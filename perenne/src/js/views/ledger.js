@@ -3,6 +3,10 @@
  * published department fee schedules; anything unconfirmed says so. */
 var P = P || {}; P.views = P.views || {};
 
+function esc(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+}
+
 P.views.ledger = function (ctx, query) {
   var ui = P.ui, S = ctx.S;
   var q = (query || "").toLowerCase();
@@ -26,8 +30,8 @@ P.views.ledger = function (ctx, query) {
     '<h2 class="h2md">Every state, <i>priced.</i></h2>' +
     '<p class="sublede">What it costs to get licensed and stay licensed in each jurisdiction, and the ' +
     'one thing in each that catches people out. Tier 1 is cheapest and fastest to enter.</p>' +
-    '<div class="tools"><input type="search" id="lq" placeholder="Search a state or a rule" value="' +
-      q.replace(/"/g, "&quot;") + '">' +
+    '<div class="tools"><input type="search" id="lq" placeholder="Search a state or a rule" aria-label="Search a state or a rule" value="' +
+      esc(query || "") + '">' +
       [[0, "All"], [1, "Tier 1"], [2, "Tier 2"], [3, "Tier 3"]].map(function (t) {
         return '<button class="tf ' + (S.tier === t[0] ? "on" : "") + '" type="button" data-tier="' +
                t[0] + '">' + t[1] + '</button>';

@@ -70,8 +70,6 @@ def check(html: str) -> None:
     li = html.count("<li>")
     if li > 400:
         sys.exit("build aborted: %d <li> elements -- a list was iterated, not split" % li)
-    for frag in ("<li>&", "{{"):
-        pass
     singles = len([m for m in re.findall(r"<li>(.*?)</li>", html) if len(re.sub(r"<[^>]*>", "", m).strip()) <= 1])
     if singles:
         sys.exit("build aborted: %d single-character <li> elements" % singles)

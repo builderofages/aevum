@@ -65,13 +65,14 @@
     },
     ledger: function (q) {
       var r = ui.el("v-ledger");
-      r.innerHTML = P.views.ledger(ctx, q !== undefined ? q : currentQuery());
+      var query = q !== undefined ? q : currentQuery();
+      r.innerHTML = P.views.ledger(ctx, query);
       var i = ui.el("lq");
       if (i) {
         i.oninput = function () {
           var v = i.value; render.ledger(v);
           var n = ui.el("lq");
-          if (n) { n.focus(); n.setSelectionRange(n.value.length, n.value.length); }
+          if (n) { n.value = v; n.focus(); n.setSelectionRange(v.length, v.length); }
         };
       }
       ui.bind(r, "tier", function (t) { S.tier = +t; P.state.save(); render.ledger(); });

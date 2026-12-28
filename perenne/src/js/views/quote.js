@@ -89,6 +89,10 @@ P.views.quote.wire = function (ctx, rerender) {
   ["age", "face", "years"].forEach(function (k) {
     var i = P.ui.el("q-" + k);
     if (!i) return;
-    i.oninput = function () { ctx.S.q[k] = +i.value; P.state.save(); rerender(); };
+    i.oninput = function () {
+      ctx.S.q[k] = +i.value; P.state.save(); rerender();
+      // The re-render replaces the slider, so put focus back for keyboard users.
+      var n = P.ui.el("q-" + k); if (n) n.focus();
+    };
   });
 };

@@ -89,7 +89,3 @@ That guard is the only functional change outside `perenne/`.
 - Neither Perenne nor Aevum has been checked against USPTO.
 - Ledger entries that could not be confirmed say *fee unverified* rather
   than carrying a guessed number.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-https://claude.ai/code/session_011QWdWy8JsNynJqt78MA2bE

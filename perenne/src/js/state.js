@@ -23,7 +23,16 @@ P.state = (function () {
 
   try {
     var raw = localStorage.getItem(KEY);
-    if (raw) { var o = JSON.parse(raw); for (var k in o) if (o.hasOwnProperty(k)) S[k] = o[k]; }
+    if (raw) {
+      var o = JSON.parse(raw);
+      for (var k in o) if (o.hasOwnProperty(k) && S.hasOwnProperty(k)) S[k] = o[k];
+    }
+    // A stored value of the wrong shape (older build, edited storage) falls
+    // back to the default rather than breaking the first render.
+    if (["company", "cover", "states", "quote", "ledger", "licence"].indexOf(S.view) < 0) S.view = "company";
+    if (!S.q || typeof S.q !== "object") S.q = { age: 35, face: 500000, years: 20 };
+    if (!S.box || typeof S.box !== "object") S.box = {};
+    if (!S.checks || typeof S.checks !== "object") S.checks = {};
   } catch (e) { /* private mode, blocked storage — run with defaults */ }
 
   function save() {

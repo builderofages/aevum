@@ -2,6 +2,7 @@
      Named .tpl deliberately: the repo's Validate workflow runs html5validator
      over every .html outside docs/, and a fragment full of unfilled placeholders fails. -->
 <title>Perenne HQ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect x=%274%27 y=%274%27 width=%2716%27 height=%2716%27 rx=%273%27 transform=%27rotate(45 12 12)%27 fill=%27%23042C53%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@500&display=swap">
